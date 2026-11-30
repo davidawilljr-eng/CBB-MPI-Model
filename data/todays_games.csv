@@ -1,51 +1,16 @@
 game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,start_time
-6653281,2026-11-29,Merrimack,Colgate,0,0,False,pre,12:00 PM ET
-6655684,2026-11-29,Maine,Niagara,0,0,False,pre,12:00 PM ET
-6650282,2026-11-29,App State,Dartmouth,0,0,False,pre,1:00 PM ET
-6653322,2026-11-29,Massachusetts,Loyola Chicago,0,0,False,pre,1:00 PM ET
-6654201,2026-11-29,UMass Lowell,Radford,0,0,False,pre,1:00 PM ET
-6654262,2026-11-29,Memphis,Dayton,0,0,False,pre,1:00 PM ET
-6655901,2026-11-29,New Haven,Mitchell,0,0,False,pre,1:00 PM ET
-6650505,2026-11-29,UIC,Canisius,0,0,False,pre,1:30 PM ET
-6649688,2026-11-29,Yale,Quinnipiac,0,0,False,pre,2:00 PM ET
-6650853,2026-11-29,Green Bay,North Dakota,0,0,False,pre,2:00 PM ET
-6651780,2026-11-29,Oregon St.,Milwaukee,0,0,False,pre,2:00 PM ET
-6652614,2026-11-29,Tulsa,IU Indy,0,0,False,pre,2:00 PM ET
-6652882,2026-11-29,Fla. Atlantic,Davidson,0,0,False,pre,2:00 PM ET
-6653115,2026-11-29,Holy Cross,New Hampshire,0,0,False,pre,2:00 PM ET
-6654155,2026-11-29,Tulane,ULM,0,0,False,pre,2:00 PM ET
-6654312,2026-11-29,Arkansas St.,Rice,0,0,False,pre,2:00 PM ET
-6654467,2026-11-29,USC Upstate,West Ga.,0,0,False,pre,2:00 PM ET
-6654873,2026-11-29,Sacred Heart,NJIT,0,0,False,pre,2:00 PM ET
-6655211,2026-11-29,New Mexico,Utah St.,0,0,False,pre,2:00 PM ET
-6656308,2026-11-29,Fairfield,Central Conn. St.,0,0,False,pre,2:00 PM ET
-6662378,2026-11-29,Col. of Charleston,Howard,0,0,False,pre,2:00 PM ET
-6663116,2026-11-29,Mercer,Ga. Southern-East,0,0,False,pre,2:00 PM ET
-6655606,2026-11-29,Lafayette,Le Moyne,0,0,False,pre,2:30 PM ET
-6656045,2026-11-29,Hofstra,Vermont,0,0,False,pre,2:30 PM ET
-6649544,2026-11-29,Charlotte,Western Caro.,0,0,False,pre,3:00 PM ET
-6652257,2026-11-29,West Florida,Florida St.,0,0,False,pre,3:00 PM ET
-6653003,2026-11-29,Oklahoma St.,Tennessee St.,0,0,False,pre,3:00 PM ET
-6653306,2026-11-29,Longwood,UMES,0,0,False,pre,3:00 PM ET
-6655164,2026-11-29,Kent St.,Malone,0,0,False,pre,3:00 PM ET
-6655769,2026-11-29,Wyoming,Eastern Wash.,0,0,False,pre,3:00 PM ET
-6656144,2026-11-29,South Fla.,Saint Louis,0,0,False,pre,3:30 PM ET
-6649746,2026-11-29,James Madison,William & Mary,0,0,False,pre,4:00 PM ET
-6651254,2026-11-29,ETSU,Morehead St.,0,0,False,pre,4:00 PM ET
-6652541,2026-11-29,SIUE,UTSA,0,0,False,pre,4:00 PM ET
-6652616,2026-11-29,Houston,Queens (NC),0,0,False,pre,4:00 PM ET
-6653494,2026-11-29,Texas Southern,Tarleton St.,0,0,False,pre,4:00 PM ET
-6654172,2026-11-29,Stanford,Portland,0,0,False,pre,4:00 PM ET
-6654811,2026-11-29,Bryant,Iona,0,0,False,pre,4:00 PM ET
-6654887,2026-11-29,American,Hampton,0,0,False,pre,4:00 PM ET
-6654898,2026-11-29,Boise St.,North Dakota St.,0,0,False,pre,4:00 PM ET
-6655972,2026-11-29,Southern Miss.,Grambling,0,0,False,pre,4:00 PM ET
-6652925,2026-11-29,LSU New Orleans ,FGCU,0,0,False,pre,5:00 PM ET
-6653667,2026-11-29,Alabama St.,Ark.-Monticello,0,0,False,pre,5:00 PM ET
-6655323,2026-11-29,Texas St.,Nicholls,0,0,False,pre,5:00 PM ET
-6660558,2026-11-29,Samford,Point U.,0,0,False,pre,5:00 PM ET
-6654378,2026-11-29,Ohio St.,Lipscomb,0,0,False,pre,5:30 PM ET
-6651953,2026-11-29,Fresno St.,South Dakota St.,0,0,False,pre,6:00 PM ET
-6653007,2026-11-29,Drake,North Texas,0,0,False,pre,6:30 PM ET
-6652706,2026-11-29,Washington,Norfolk St.,0,0,False,pre,7:30 PM ET
-6654068,2026-11-29,Grand Canyon,UIW,0,0,False,pre,8:00 PM ET
+6655925,2026-11-30,A&M-Corpus Christi,S'western Adventist,0,0,False,pre,12:00 PM ET
+6651360,2026-11-30,UConn,Rider,0,0,False,pre,6:30 PM ET
+6649033,2026-11-30,Loyola Maryland,Hartwick,0,0,False,pre,7:00 PM ET
+6649061,2026-11-30,Coppin St.,Central Penn,0,0,False,pre,7:00 PM ET
+6653994,2026-11-30,FDU,Binghamton,0,0,False,pre,7:00 PM ET
+6655134,2026-11-30,Kennesaw St.,Florida A&M,0,0,False,pre,7:00 PM ET
+6651616,2026-11-30,Wichita St.,Southeast Mo. St.,0,0,False,pre,7:30 PM ET
+6655477,2026-11-30,McNeese,Champion Chris.,0,0,False,pre,7:30 PM ET
+6648905,2026-11-30,Missouri St.,Lindenwood,0,0,False,pre,8:00 PM ET
+6651990,2026-11-30,South Dakota,Montana St.,0,0,False,pre,8:00 PM ET
+6653581,2026-11-30,Houston Christian,Western Ill.,0,0,False,pre,8:00 PM ET
+6654637,2026-11-30,Murray St.,Washington St.,0,0,False,pre,8:00 PM ET
+6655175,2026-11-30,Evansville,Chicago St.,0,0,False,pre,8:00 PM ET
+6656278,2026-11-30,Kansas City,Peru St.,0,0,False,pre,8:00 PM ET
+6653736,2026-11-30,Arizona St.,Montana,0,0,False,pre,9:00 PM ET
