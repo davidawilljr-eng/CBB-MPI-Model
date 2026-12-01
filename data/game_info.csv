@@ -1460,7 +1460,7 @@ game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,s
 6654256,2026-11-27,South Dakota,Clarke,99,47,False,final,2:00 PM ET
 6654747,2026-11-27,Vanderbilt,Southern U.,111,56,False,final,2:00 PM ET
 6655681,2026-11-27,Le Moyne,Maine,86,90,False,final,2:00 PM ET
-6660925,2026-11-27,South Alabama,Fresno St.,61,81,False,final,2:00 PM ET
+6679624,2026-11-27,South Alabama,Fresno St.,61,81,False,final,2:00 PM ET
 6679558,2026-11-27,UCLA,Georgetown,75,63,False,final,2:30 PM ET
 6649280,2026-11-27,Butler,Bellarmine,92,56,False,final,3:00 PM ET
 6652423,2026-11-27,UAB,AUM,102,62,False,final,3:00 PM ET
@@ -1561,7 +1561,6 @@ game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,s
 6653532,2026-11-28,Seattle U,UC Irvine,80,83,False,final,5:00 PM ET
 6653694,2026-11-28,CSU Bakersfield,Northern Ariz.,61,67,False,final,5:00 PM ET
 6654400,2026-11-28,UC Riverside,Lincoln (CA),95,45,False,final,5:00 PM ET
-6651951,2026-11-28,South Dakota St.,South Alabama,72,82,False,final,6:00 PM ET
 6653005,2026-11-28,North Dakota St.,Drake,70,82,False,final,6:00 PM ET
 6654094,2026-11-28,Richmond,VMI,89,87,False,final,6:00 PM ET
 6654957,2026-11-28,Jacksonville,Trinity Baptist,96,60,False,final,6:00 PM ET
@@ -1630,3 +1629,18 @@ game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,s
 6653007,2026-11-29,Drake,North Texas,47,62,False,final,6:30 PM ET
 6652706,2026-11-29,Washington,Norfolk St.,68,59,False,final,7:30 PM ET
 6654068,2026-11-29,Grand Canyon,UIW,91,71,False,final,8:00 PM ET
+6655925,2026-11-30,A&M-Corpus Christi,S'western Adventist,79,36,False,final,12:00 PM ET
+6651360,2026-11-30,UConn,Rider,103,49,False,final,6:30 PM ET
+6649033,2026-11-30,Loyola Maryland,Hartwick,62,54,False,final,7:00 PM ET
+6649061,2026-11-30,Coppin St.,Central Penn,106,27,False,final,7:00 PM ET
+6653994,2026-11-30,FDU,Binghamton,76,70,False,final,7:00 PM ET
+6655134,2026-11-30,Kennesaw St.,Florida A&M,70,54,False,final,7:00 PM ET
+6651616,2026-11-30,Wichita St.,Southeast Mo. St.,97,70,False,final,7:30 PM ET
+6655477,2026-11-30,McNeese,Champion Chris.,86,64,False,final,7:30 PM ET
+6648905,2026-11-30,Missouri St.,Lindenwood,61,84,False,final,8:00 PM ET
+6651990,2026-11-30,South Dakota,Montana St.,72,84,False,final,8:00 PM ET
+6653581,2026-11-30,Houston Christian,Western Ill.,80,65,False,final,8:00 PM ET
+6654637,2026-11-30,Murray St.,Washington St.,76,72,False,final,8:00 PM ET
+6655175,2026-11-30,Evansville,Chicago St.,85,81,False,final,8:00 PM ET
+6656278,2026-11-30,Kansas City,Peru St.,102,57,False,final,8:00 PM ET
+6653736,2026-11-30,Arizona St.,Montana,72,57,False,final,9:00 PM ET
