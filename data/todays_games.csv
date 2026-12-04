@@ -1,30 +1,22 @@
 game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,start_time
-6652737,2026-12-03,Indiana,Western Ill.,0,0,False,pre,6:00 PM ET
-6653516,2026-12-03,Vermont,Princeton,0,0,False,pre,6:00 PM ET
-6649063,2026-12-03,VCU,Coppin St.,0,0,False,pre,7:00 PM ET
-6649754,2026-12-03,Elon,James Madison,0,0,False,pre,7:00 PM ET
-6651992,2026-12-03,North Florida,South Dakota,0,0,False,pre,7:00 PM ET
-6653995,2026-12-03,Le Moyne,Binghamton,0,0,False,pre,7:00 PM ET
-6654202,2026-12-03,Radford,Virginia-Lynchburg,0,0,False,pre,7:00 PM ET
-6660575,2026-12-03,Central Conn. St.,Mitchell,0,0,False,pre,7:00 PM ET
-6663377,2026-12-03,Fordham,St. Francis (IL),0,0,False,pre,7:00 PM ET
-6655481,2026-12-03,Green Bay,NIU,0,0,False,pre,7:30 PM ET
-6656355,2026-12-03,Southeast Mo. St.,Mission U.,0,0,False,pre,7:30 PM ET
-6651782,2026-12-03,Milwaukee,Wright St.,0,0,False,pre,8:00 PM ET
-6652275,2026-12-03,St. Thomas (MN),North Central (MN),0,0,False,pre,8:00 PM ET
-6654313,2026-12-03,Arkansas St.,Missouri St.,0,0,False,pre,8:00 PM ET
-6654638,2026-12-03,Southern Ill.,Washington St.,0,0,False,pre,8:00 PM ET
-6654684,2026-12-03,Northern Colo.,Idaho,0,0,False,pre,8:00 PM ET
-6655275,2026-12-03,North Dakota St.,UC Davis,0,0,False,pre,8:00 PM ET
-6655332,2026-12-03,Northern Ariz.,Montana,0,0,False,pre,8:00 PM ET
-6655861,2026-12-03,Nicholls,UTRGV,0,0,False,pre,8:00 PM ET
-6655975,2026-12-03,Howard,Grambling,0,0,False,pre,8:00 PM ET
-6650162,2026-12-03,Southern Utah,Idaho St.,0,0,False,pre,8:30 PM ET
-6652431,2026-12-03,Utah Tech,Weber St.,0,0,False,pre,9:00 PM ET
-6653695,2026-12-03,CSU Bakersfield,UC Santa Barbara,0,0,False,pre,9:30 PM ET
-6649129,2026-12-03,Cal St. Fullerton,Sacramento St.,0,0,False,pre,10:00 PM ET
-6651754,2026-12-03,CSUN,Cal Poly,0,0,False,pre,10:00 PM ET
-6653424,2026-12-03,Long Beach St.,Utah Valley,0,0,False,pre,10:00 PM ET
-6654401,2026-12-03,UC Irvine,UC Riverside,0,0,False,pre,10:00 PM ET
-6655015,2026-12-03,Portland St.,Eastern Wash.,0,0,False,pre,10:00 PM ET
-6648948,2026-12-03,UC San Diego,California Baptist,0,0,False,pre,10:30 PM ET
+6660636,2026-12-04,Prairie View,Jarvis Christian,0,0,False,pre,4:00 PM ET
+6655976,2026-12-04,Tennessee St.,Grambling,0,0,False,pre,5:00 PM ET
+6652594,2026-12-04,Bryant,Brown,0,0,False,pre,6:00 PM ET
+6652937,2026-12-04,New Haven,Columbia,0,0,False,pre,6:00 PM ET
+6653828,2026-12-04,Niagara,Mount St. Mary's,0,0,False,pre,6:30 PM ET
+6650507,2026-12-04,Canisius,Rider,0,0,False,pre,7:00 PM ET
+6650825,2026-12-04,High Point,Wagner,0,0,False,pre,7:00 PM ET
+6651362,2026-12-04,Illinois,UConn,0,0,False,pre,7:00 PM ET
+6653131,2026-12-04,Fairfield,Manhattan,0,0,False,pre,7:00 PM ET
+6653621,2026-12-04,Seton Hall,Kansas St.,0,0,False,pre,7:00 PM ET
+6654793,2026-12-04,Iona,Quinnipiac,0,0,False,pre,7:00 PM ET
+6654855,2026-12-04,Siena,Merrimack,0,0,False,pre,7:00 PM ET
+6654874,2026-12-04,Marist,Sacred Heart,0,0,False,pre,7:00 PM ET
+6654944,2026-12-04,Duke,Harvard,0,0,False,pre,7:00 PM ET
+6655400,2026-12-04,FDU,Lafayette,0,0,False,pre,7:00 PM ET
+6652303,2026-12-04,UNI,Wartburg,0,0,False,pre,8:00 PM ET
+6652804,2026-12-04,North Texas,Bradley,0,0,False,pre,8:00 PM ET
+6655637,2026-12-04,Rice,Sam Houston,0,0,False,pre,8:00 PM ET
+6655641,2026-12-04,Loyola Chicago,Augustana (IL),0,0,False,pre,8:00 PM ET
+6652708,2026-12-04,Norfolk St.,Florida A&M,0,0,False,pre,8:30 PM ET
+6654924,2026-12-04,LMU (CA),Hawaii,0,0,False,pre,10:00 PM ET
