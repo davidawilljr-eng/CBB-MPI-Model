@@ -1,81 +1,81 @@
 Overall Seed,Seed,Region,Team and Record,Conference,Bid Type,MPI,WAB,Bubble Status
-1,1,East,Houston (10-0),big-12,Auto-Bid,27.55,3.28,
-2,1,South,Kansas (8-1),big-12,At-Large,25.79,2.09,
-3,1,Midwest,Illinois (8-1),big-ten,Auto-Bid,24.17,1.73,
-4,1,West,Vanderbilt (9-0),sec,Auto-Bid,21.85,2.58,
-5,2,West,Tennessee (8-1),sec,At-Large,21.39,2.32,
-6,2,Midwest,Indiana (10-0),big-ten,At-Large,21.12,2.42,
-7,2,South,Arizona (8-2),big-12,At-Large,21.81,1.93,
-8,2,East,Texas (9-0),sec,At-Large,20.19,2.34,
-9,3,East,Ole Miss (7-1),sec,At-Large,21.03,1.97,
-10,3,South,Virginia (9-1),acc,Auto-Bid,20.25,2.28,
-11,3,Midwest,Pittsburgh (10-0),acc,At-Large,17.67,3.24,
-12,3,West,Florida (7-2),sec,At-Large,20.9,1.82,
-13,4,West,Texas A&M (8-1),sec,At-Large,19.6,2.1,
-14,4,Midwest,Miami (FL) (9-2),acc,At-Large,20.26,1.83,
-15,4,South,UCLA (9-1),big-ten,At-Large,19.57,1.98,
-16,4,East,Michigan St. (8-1),big-ten,At-Large,19.71,1.92,
-17,5,East,Duke (7-2),acc,At-Large,21.24,1.23,
-18,5,South,Cincinnati (9-1),big-12,At-Large,19.56,1.72,
-19,5,Midwest,BYU (8-1),big-12,At-Large,18.95,1.7,
-20,5,West,Texas Tech (7-1),big-12,At-Large,18.62,1.54,
-21,6,West,TCU (7-2),big-12,At-Large,17.9,1.42,
-22,6,Midwest,Louisville (7-3),acc,At-Large,17.08,1.69,
-23,6,South,LSU (10-0),sec,At-Large,14.69,2.58,
-24,6,East,St. John's (NY) (9-1),big-east,Auto-Bid,16.21,1.87,
-25,7,East,UConn (5-3),big-east,At-Large,18.95,0.34,
-26,7,South,Southern California (9-1),big-ten,At-Large,14.63,2.05,
-27,7,Midwest,Creighton (7-3),big-east,At-Large,16.74,1.18,
-28,7,West,Auburn (5-3),sec,At-Large,20.39,-0.3,
-29,8,West,Gonzaga (5-3),pac-12,Auto-Bid,18.91,0.29,
-30,8,Midwest,Baylor (6-3),big-12,At-Large,18.54,0.43,
-31,8,South,West Virginia (7-2),big-12,At-Large,15.69,1.52,
-32,8,East,Iowa St. (6-3),big-12,At-Large,20.0,-0.26,
-33,9,East,Utah St. (8-1),pac-12,At-Large,16.24,0.99,
-34,9,South,Nebraska (8-1),big-ten,At-Large,14.55,1.55,
-35,9,Midwest,Alabama (6-3),sec,At-Large,17.9,0.19,
-36,9,West,Memphis (7-3),american,Auto-Bid,13.41,1.74,
-37,10,West,Oklahoma St. (8-2),big-12,At-Large,15.34,0.75,
-38,10,Midwest,Michigan (6-4),big-ten,At-Large,16.45,0.11,
-39,10,South,Arkansas (6-3),sec,At-Large,16.23,0.17,
-40,11,West,Ohio St. (6-3),big-ten,At-Large,16.16,0.18,Opening Round (At-Large Play-In)
-41,11,East,Seton Hall (8-1),big-east,At-Large,11.88,1.83,Opening Round (At-Large Play-In)
-42,11,South,San Diego St. (7-2),pac-12,At-Large,13.99,0.7,Opening Round (At-Large Play-In)
-43,11,Midwest,Kentucky (6-3),sec,At-Large,15.13,0.13,Opening Round (At-Large Play-In)
-44,11,West,Iowa (6-2),big-ten,At-Large,14.47,0.35,Opening Round (At-Large Play-In)
-45,11,East,Marquette (6-4),big-east,At-Large,17.24,-0.79,Opening Round (At-Large Play-In)
-46,11,South,Minnesota (7-2),big-ten,At-Large,13.15,0.83,Opening Round (At-Large Play-In)
-47,11,Midwest,Notre Dame (8-3),acc,At-Large,12.46,0.99,Opening Round (At-Large Play-In)
-48,11,West,Wichita St. (8-1),american,At-Large,10.13,1.73,Opening Round (At-Large Play-In)
-49,11,East,DePaul (7-2),big-east,At-Large,12.97,0.57,Opening Round (At-Large Play-In)
-50,11,South,Georgia (7-2),sec,At-Large,11.79,0.97,Opening Round (At-Large Play-In)
-51,11,Midwest,Villanova (7-3),big-east,At-Large,13.27,0.36,Opening Round (At-Large Play-In)
-52,13,West,VCU (6-2),atlantic-10,Auto-Bid,10.51,0.47,
-53,14,West,New Mexico (6-2),mountain-west,Auto-Bid,11.55,-0.12,
-54,14,Midwest,Murray St. (8-1),mvc,Auto-Bid,8.55,0.46,
-55,14,South,Saint Mary's (CA) (7-3),wcc,Auto-Bid,8.73,0.08,
-56,14,East,High Point (10-0),big-south,Auto-Bid,4.92,1.4,
-57,15,East,UC Santa Barbara (6-1),big-west,Auto-Bid,4.86,0.09,
+1,1,East,Houston (10-0),big-12,Auto-Bid,27.48,3.24,
+2,1,South,Kansas (9-1),big-12,At-Large,27.12,2.73,
+3,1,Midwest,Vanderbilt (10-0),sec,Auto-Bid,22.72,3.16,
+4,1,West,Illinois (8-1),big-ten,Auto-Bid,24.2,1.71,
+5,2,West,Indiana (10-0),big-ten,At-Large,21.09,2.41,
+6,2,Midwest,Arizona (8-2),big-12,At-Large,21.95,1.92,
+7,2,South,Texas (9-0),sec,At-Large,20.27,2.35,
+8,2,East,Virginia (9-1),acc,Auto-Bid,20.32,2.28,
+9,3,East,Ole Miss (7-1),sec,At-Large,21.09,1.97,
+10,3,South,Pittsburgh (10-0),acc,At-Large,17.61,3.21,
+11,3,Midwest,Florida (8-2),sec,At-Large,20.92,1.87,
+12,3,West,Tennessee (8-2),sec,At-Large,20.64,1.7,
+13,4,West,Miami (FL) (9-2),acc,At-Large,20.25,1.82,
+14,4,Midwest,Texas A&M (9-1),sec,At-Large,19.43,2.13,
+15,4,South,UCLA (9-1),big-ten,At-Large,19.61,1.98,
+16,4,East,Michigan St. (8-1),big-ten,At-Large,19.57,1.88,
+17,5,East,Duke (7-2),acc,At-Large,21.11,1.2,
+18,5,South,Cincinnati (9-1),big-12,At-Large,19.5,1.69,
+19,5,Midwest,BYU (8-1),big-12,At-Large,18.9,1.67,
+20,5,West,Texas Tech (7-1),big-12,At-Large,18.55,1.54,
+21,6,West,TCU (7-2),big-12,At-Large,17.89,1.41,
+22,6,Midwest,LSU (10-0),sec,At-Large,14.81,2.63,
+23,6,South,Louisville (7-3),acc,At-Large,17.06,1.67,
+24,6,East,St. John's (NY) (9-1),big-east,Auto-Bid,16.29,1.88,
+25,7,East,Auburn (6-3),sec,At-Large,20.56,-0.21,
+26,7,South,Baylor (6-3),big-12,At-Large,18.61,0.43,
+27,7,Midwest,UConn (5-3),big-east,At-Large,18.91,0.31,
+28,7,West,Creighton (7-3),big-east,At-Large,16.74,1.17,
+29,8,West,Southern California (9-1),big-ten,At-Large,14.59,2.02,
+30,8,Midwest,West Virginia (7-2),big-12,At-Large,15.78,1.53,
+31,8,South,Gonzaga (5-3),pac-12,Auto-Bid,18.88,0.29,
+32,8,East,Iowa St. (6-3),big-12,At-Large,19.98,-0.28,
+33,9,East,Utah St. (8-1),pac-12,At-Large,16.11,0.98,
+34,9,South,Nebraska (8-1),big-ten,At-Large,14.63,1.53,
+35,9,Midwest,Alabama (6-3),sec,At-Large,17.91,0.18,
+36,9,West,Memphis (7-3),american,Auto-Bid,13.62,1.77,
+37,10,West,Oklahoma St. (8-2),big-12,At-Large,15.33,0.74,
+38,10,Midwest,Seton Hall (8-1),big-east,At-Large,12.06,1.87,
+39,10,South,Michigan (6-4),big-ten,At-Large,16.48,0.1,
+40,11,West,Arkansas (6-3),sec,At-Large,16.2,0.15,Opening Round (At-Large Play-In)
+41,11,East,San Diego St. (7-2),pac-12,At-Large,14.03,0.7,Opening Round (At-Large Play-In)
+42,11,South,Kentucky (6-3),sec,At-Large,15.18,0.14,Opening Round (At-Large Play-In)
+43,11,Midwest,Iowa (6-2),big-ten,At-Large,14.6,0.34,Opening Round (At-Large Play-In)
+44,11,West,Marquette (6-4),big-east,At-Large,17.19,-0.82,Opening Round (At-Large Play-In)
+45,11,East,Minnesota (7-2),big-ten,At-Large,13.09,0.79,Opening Round (At-Large Play-In)
+46,11,South,Notre Dame (8-3),acc,At-Large,12.53,1.0,Opening Round (At-Large Play-In)
+47,11,Midwest,Wichita St. (8-1),american,At-Large,10.21,1.72,Opening Round (At-Large Play-In)
+48,11,West,South Carolina (8-1),sec,At-Large,11.72,1.05,Opening Round (At-Large Play-In)
+49,11,East,DePaul (7-2),big-east,At-Large,12.94,0.56,Opening Round (At-Large Play-In)
+50,11,South,Ohio St. (6-4),big-ten,At-Large,15.55,-0.5,Opening Round (At-Large Play-In)
+51,11,Midwest,Villanova (7-3),big-east,At-Large,13.33,0.36,Opening Round (At-Large Play-In)
+52,13,West,VCU (6-2),atlantic-10,Auto-Bid,10.48,0.46,
+53,14,West,Murray St. (9-1),mvc,Auto-Bid,9.16,0.86,
+54,14,Midwest,New Mexico (6-2),mountain-west,Auto-Bid,11.55,-0.13,
+55,14,South,Saint Mary's (CA) (7-3),wcc,Auto-Bid,8.84,0.1,
+56,14,East,High Point (10-0),big-south,Auto-Bid,4.7,1.39,
+57,15,East,UC Santa Barbara (6-1),big-west,Auto-Bid,4.88,0.08,
 58,15,South,Tennessee Tech (7-2),socon,Auto-Bid,3.05,0.42,
-59,15,Midwest,Miami (OH) (6-1),mac,Auto-Bid,2.35,0.49,
-60,15,West,Old Dominion (7-2),sun-belt,Auto-Bid,2.48,0.08,
-61,15,West,UNCW (8-1),caa,Auto-Bid,0.67,0.38,
-62,15,Midwest,Wright St. (6-3),horizon,Auto-Bid,3.47,-1.17,
-63,15,South,Columbia (6-3),ivy-league,Auto-Bid,2.73,-1.16,
-64,15,East,Western Ky. (4-4),cusa,Auto-Bid,2.4,-1.1,
-65,16,East,Central Ark. (3-4),uac-,Auto-Bid,0.16,-0.49,Opening Round (Auto-Bid Play-In)
-66,16,South,Siena (6-3),metro,Auto-Bid,-2.34,-0.58,Opening Round (Auto-Bid Play-In)
-67,16,Midwest,UT Martin (4-3),ovc,Auto-Bid,-1.37,-1.28,Opening Round (Auto-Bid Play-In)
-68,16,West,McNeese (3-2),southland,Auto-Bid,-3.46,-0.56,Opening Round (Auto-Bid Play-In)
-69,16,East,Queens (NC) (5-5),asun,Auto-Bid,-3.58,-1.11,Opening Round (Auto-Bid Play-In)
-70,16,South,Boston U. (6-3),patriot,Auto-Bid,-4.47,-1.09,Opening Round (Auto-Bid Play-In)
-71,16,Midwest,Portland St. (5-4),big-sky,Auto-Bid,-3.73,-1.55,Opening Round (Auto-Bid Play-In)
-72,16,West,South Dakota St. (4-4),summit-league,Auto-Bid,-1.81,-2.38,Opening Round (Auto-Bid Play-In)
-73,16,East,UMass Lowell (5-5),america-east,Auto-Bid,-3.51,-2.08,Opening Round (Auto-Bid Play-In)
-74,16,South,FDU (5-3),nec,Auto-Bid,-7.93,-0.53,Opening Round (Auto-Bid Play-In)
-75,16,Midwest,Alabama A&M (3-3),swac,Auto-Bid,-7.98,-1.69,Opening Round (Auto-Bid Play-In)
-76,16,West,Howard (5-4),meac,Auto-Bid,-7.23,-2.14,Opening Round (Auto-Bid Play-In)
-77,-,-,South Carolina (7-1),sec,At-Large,11.87,0.9,First Four Out
-78,-,-,Xavier (7-3),big-east,At-Large,14.05,-0.04,First Four Out
-79,-,-,Missouri (7-2),sec,At-Large,14.8,-0.39,First Four Out
-80,-,-,Florida St. (8-2),acc,At-Large,12.62,0.23,First Four Out
+59,15,Midwest,Miami (OH) (6-1),mac,Auto-Bid,2.27,0.46,
+60,15,West,Old Dominion (7-2),sun-belt,Auto-Bid,2.55,0.09,
+61,15,West,UNCW (8-1),caa,Auto-Bid,0.66,0.36,
+62,15,Midwest,Wright St. (6-3),horizon,Auto-Bid,3.49,-1.18,
+63,15,South,Columbia (6-3),ivy-league,Auto-Bid,2.82,-1.16,
+64,15,East,Western Ky. (4-4),cusa,Auto-Bid,2.51,-1.07,
+65,16,East,Central Ark. (3-4),uac-,Auto-Bid,0.02,-0.5,Opening Round (Auto-Bid Play-In)
+66,16,South,Siena (7-3),metro,Auto-Bid,-1.1,-0.45,Opening Round (Auto-Bid Play-In)
+67,16,Midwest,McNeese (3-2),southland,Auto-Bid,-3.38,-0.55,Opening Round (Auto-Bid Play-In)
+68,16,West,UT Martin (4-4),ovc,Auto-Bid,-1.07,-1.71,Opening Round (Auto-Bid Play-In)
+69,16,East,Queens (NC) (5-5),asun,Auto-Bid,-3.6,-1.12,Opening Round (Auto-Bid Play-In)
+70,16,South,Boston U. (6-3),patriot,Auto-Bid,-4.39,-1.1,Opening Round (Auto-Bid Play-In)
+71,16,Midwest,Portland St. (5-4),big-sky,Auto-Bid,-3.71,-1.55,Opening Round (Auto-Bid Play-In)
+72,16,West,South Dakota St. (4-4),summit-league,Auto-Bid,-1.83,-2.39,Opening Round (Auto-Bid Play-In)
+73,16,East,UMass Lowell (5-5),america-east,Auto-Bid,-3.5,-2.13,Opening Round (Auto-Bid Play-In)
+74,16,South,FDU (5-3),nec,Auto-Bid,-7.95,-0.53,Opening Round (Auto-Bid Play-In)
+75,16,Midwest,Alabama A&M (3-3),swac,Auto-Bid,-7.96,-1.7,Opening Round (Auto-Bid Play-In)
+76,16,West,Howard (5-4),meac,Auto-Bid,-7.4,-2.15,Opening Round (Auto-Bid Play-In)
+77,-,-,Georgia (7-2),sec,At-Large,11.73,0.96,First Four Out
+78,-,-,Xavier (7-3),big-east,At-Large,13.96,-0.04,First Four Out
+79,-,-,North Carolina (6-3),acc,At-Large,15.25,-0.68,First Four Out
+80,-,-,Florida St. (8-2),acc,At-Large,12.69,0.21,First Four Out

@@ -1,42 +1,21 @@
 game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,start_time
-6650458,2026-12-06,Florida,Vermont,0,0,False,pre,12:00 PM ET
-6652132,2026-12-06,Ohio St.,Maryland,0,0,False,pre,12:00 PM ET
-6653958,2026-12-06,South Carolina,UT Martin,0,0,False,pre,12:00 PM ET
-6650509,2026-12-06,Canisius,Mount St. Mary's,0,0,False,pre,1:00 PM ET
-6651229,2026-12-06,Northeastern,Princeton,0,0,False,pre,1:00 PM ET
-6651540,2026-12-06,Massachusetts,Wake Forest,0,0,False,pre,1:00 PM ET
-6651905,2026-12-06,UCF,American,0,0,False,pre,1:00 PM ET
-6653022,2026-12-06,Clemson,Le Moyne,0,0,False,pre,1:00 PM ET
-6653261,2026-12-06,Indiana St.,Southern Ind.,0,0,False,pre,1:00 PM ET
-6654797,2026-12-06,Iona,Marist,0,0,False,pre,1:00 PM ET
-6656309,2026-12-06,Merrimack,Fairfield,0,0,False,pre,1:00 PM ET
-6649201,2026-12-06,Tulane,Louisiana,0,0,False,pre,2:00 PM ET
-6650286,2026-12-06,Dartmouth,Maine Maritime,0,0,False,pre,2:00 PM ET
-6650571,2026-12-06,Air Force,Navy,0,0,False,pre,2:00 PM ET
-6650827,2026-12-06,High Point,William Peace,0,0,False,pre,2:00 PM ET
-6650995,2026-12-06,Saint Peter's,Sacred Heart,0,0,False,pre,2:00 PM ET
-6653556,2026-12-06,Elon,N.C. Wesleyan,0,0,False,pre,2:00 PM ET
-6653975,2026-12-06,Niagara,Rider,0,0,False,pre,2:00 PM ET
-6654140,2026-12-06,Col. of Charleston,Davidson,0,0,False,pre,2:00 PM ET
-6654856,2026-12-06,Quinnipiac,Siena,0,0,False,pre,2:00 PM ET
-6655042,2026-12-06,UNC Asheville,Alice Lloyd,0,0,False,pre,2:00 PM ET
-6655808,2026-12-06,Charlotte,North Ala.,0,0,False,pre,2:00 PM ET
-6656146,2026-12-06,Saint Louis,Southeast Mo. St.,0,0,False,pre,2:00 PM ET
-6649290,2026-12-06,North Carolina,Butler,0,0,False,pre,3:00 PM ET
-6654314,2026-12-06,Arkansas St.,Little Rock,0,0,False,pre,3:00 PM ET
-6655679,2026-12-06,UIC,Calumet Col.,0,0,False,pre,3:00 PM ET
-6652595,2026-12-06,Central Conn. St.,Brown,0,0,False,pre,3:30 PM ET
-6649607,2026-12-06,Texas A&M,Ark.-Pine Bluff,0,0,False,pre,4:00 PM ET
-6649748,2026-12-06,James Madison,Longwood,0,0,False,pre,4:00 PM ET
-6653802,2026-12-06,Jacksonville St.,Louisiana Tech,0,0,False,pre,4:00 PM ET
-6654616,2026-12-06,Auburn,Eastern Ky.,0,0,False,pre,4:00 PM ET
-6654639,2026-12-06,Washington St.,North Dakota St.,0,0,False,pre,4:00 PM ET
-6655307,2026-12-06,Stanford,Pacific,0,0,False,pre,4:00 PM ET
-6655382,2026-12-06,Georgia Tech,Murray St.,0,0,False,pre,4:00 PM ET
-6656015,2026-12-06,North Texas,Mississippi Val.,0,0,False,pre,4:00 PM ET
-6650703,2026-12-06,Missouri,Kansas,0,0,False,pre,5:00 PM ET
-6655312,2026-12-06,New Haven,Medgar Evers,0,0,False,pre,5:00 PM ET
-6654511,2026-12-06,West Ga.,Life (GA),0,0,False,pre,6:00 PM ET
-6651458,2026-12-06,Tennessee,NC State,0,0,False,pre,7:00 PM ET
-6653564,2026-12-06,Missouri St.,Tulsa,0,0,False,pre,7:00 PM ET
-6651724,2026-12-06,California,Vanderbilt,0,0,False,pre,8:00 PM ET
+6649550,2026-12-07,Western Caro.,Southern Va.,0,0,False,pre,11:00 AM ET
+6654097,2026-12-07,VMI,Christendom,0,0,False,pre,6:00 PM ET
+6654342,2026-12-07,Army West Point,York (NY),0,0,False,pre,6:00 PM ET
+6649065,2026-12-07,Coppin St.,Mercyhurst,0,0,False,pre,7:00 PM ET
+6649230,2026-12-07,Mississippi St.,Alabama A&M,0,0,False,pre,7:00 PM ET
+6650404,2026-12-07,Southeastern La.,Houston Christian,0,0,False,pre,7:00 PM ET
+6651342,2026-12-07,Charleston So.,Warren Wilson,0,0,False,pre,7:00 PM ET
+6652739,2026-12-07,Iowa,Indiana,0,0,False,pre,7:00 PM ET
+6654485,2026-12-07,VCU,N.C. Central,0,0,False,pre,7:00 PM ET
+6654742,2026-12-07,Lamar University,East Texas A&M,0,0,False,pre,7:00 PM ET
+6655402,2026-12-07,Fordham,FDU,0,0,False,pre,7:00 PM ET
+6655494,2026-12-07,Seton Hall,NJIT,0,0,False,pre,7:00 PM ET
+6655607,2026-12-07,Lafayette,Penn,0,0,False,pre,7:00 PM ET
+6652941,2026-12-07,LSU New Orleans ,A&M-Corpus Christi,0,0,False,pre,7:30 PM ET
+6653756,2026-12-07,LMU (CA),FGCU,0,0,False,pre,7:30 PM ET
+6654109,2026-12-07,McNeese,UIW,0,0,False,pre,7:30 PM ET
+6654296,2026-12-07,Tennessee Tech,Welch,0,0,False,pre,7:30 PM ET
+6653397,2026-12-07,Ole Miss,William & Mary,0,0,False,pre,8:00 PM ET
+6653043,2026-12-07,Oklahoma,Alabama St.,0,0,False,pre,9:00 PM ET
+6655817,2026-12-07,Montana St.,West Coast Baptist,0,0,False,pre,9:00 PM ET
