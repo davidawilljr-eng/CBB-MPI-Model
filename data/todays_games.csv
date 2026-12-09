@@ -1,57 +1,54 @@
 game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,start_time
-6653120,2026-12-08,UMBC,Bucknell,0,0,False,pre,6:00 PM ET
-6651424,2026-12-08,Houston,Alabama,0,0,False,pre,6:30 PM ET
-6652651,2026-12-08,St. John's (NY),Wagner,0,0,False,pre,6:30 PM ET
-6655767,2026-12-08,Kansas City,Denver,0,0,False,pre,6:30 PM ET
-6656103,2026-12-08,Winthrop,Bob Jones,0,0,False,pre,6:30 PM ET
-6652018,2026-12-08,Stony Brook,SUNY Canton,0,0,False,pre,6:31 PM ET
-6648892,2026-12-08,Lindenwood,Mission U.,0,0,False,pre,7:00 PM ET
-6649037,2026-12-08,Manhattan,Loyola Maryland,0,0,False,pre,7:00 PM ET
-6650134,2026-12-08,Saint Joseph's,Boston U.,0,0,False,pre,7:00 PM ET
-6650485,2026-12-08,UAB,Belmont,0,0,False,pre,7:00 PM ET
-6651258,2026-12-08,ETSU,Presbyterian,0,0,False,pre,7:00 PM ET
-6651298,2026-12-08,Monmouth,La Salle,0,0,False,pre,7:00 PM ET
-6651364,2026-12-08,UConn,Mississippi Val.,0,0,False,pre,7:00 PM ET
-6651542,2026-12-08,Wake Forest,Hampton,0,0,False,pre,7:00 PM ET
-6652405,2026-12-08,Ball St.,Evansville,0,0,False,pre,7:00 PM ET
-6652714,2026-12-08,Providence,Fairfield,0,0,False,pre,7:00 PM ET
-6652799,2026-12-08,Chattanooga,Point U.,0,0,False,pre,7:00 PM ET
-6652823,2026-12-08,Virginia,Bethune-Cookman,0,0,False,pre,7:00 PM ET
-6652938,2026-12-08,Columbia,Hofstra,0,0,False,pre,7:00 PM ET
-6652985,2026-12-08,Notre Dame,LIU,0,0,False,pre,7:00 PM ET
-6653119,2026-12-08,Holy Cross,JWU (Providence),0,0,False,pre,7:00 PM ET
-6653283,2026-12-08,Syracuse,Colgate,0,0,False,pre,7:00 PM ET
-6653903,2026-12-08,Minnesota,Illinois,0,0,False,pre,7:00 PM ET
-6654492,2026-12-08,Northern Ky.,Defiance,0,0,False,pre,7:00 PM ET
-6654509,2026-12-08,Princeton,Bry. & Strat. (Alb.),0,0,False,pre,7:00 PM ET
-6655152,2026-12-08,George Mason,Morgan St.,0,0,False,pre,7:00 PM ET
-6655734,2026-12-08,Cornell,UAlbany,0,0,False,pre,7:00 PM ET
-6656256,2026-12-08,Western Ill.,St. Ambrose,0,0,False,pre,7:00 PM ET
-6650649,2026-12-08,Kentucky,Bryant,0,0,False,pre,7:30 PM ET
-6653996,2026-12-08,Delaware St.,Binghamton,0,0,False,pre,7:30 PM ET
-6655540,2026-12-08,Texas Tech,Omaha,0,0,False,pre,7:30 PM ET
-6650683,2026-12-08,TCU,Alabama St.,0,0,False,pre,8:00 PM ET
-6650935,2026-12-08,Texas,Jackson St.,0,0,False,pre,8:00 PM ET
-6651155,2026-12-08,SMU,UTSA,0,0,False,pre,8:00 PM ET
-6651786,2026-12-08,South Dakota St.,Milwaukee,0,0,False,pre,8:00 PM ET
-6652809,2026-12-08,Bradley,Green Bay,0,0,False,pre,8:00 PM ET
-6653334,2026-12-08,Penn St.,Nebraska,0,0,False,pre,8:00 PM ET
-6653335,2026-12-08,Valparaiso,St. Xavier,0,0,False,pre,8:00 PM ET
-6653497,2026-12-08,Tarleton St.,UNT Dallas,0,0,False,pre,8:00 PM ET
-6655325,2026-12-08,Texas St.,UTRGV,0,0,False,pre,8:00 PM ET
-6649820,2026-12-08,Grand Canyon,Northwestern St.,0,0,False,pre,9:00 PM ET
-6650330,2026-12-08,Arkansas,Oakland,0,0,False,pre,9:00 PM ET
-6651998,2026-12-08,Montana,South Dakota,0,0,False,pre,9:00 PM ET
-6652623,2026-12-08,Kansas St.,IU Indy,0,0,False,pre,9:00 PM ET
-6653162,2026-12-08,Colorado St.,Queens (NC),0,0,False,pre,9:00 PM ET
-6654945,2026-12-08,Duke,Georgia,0,0,False,pre,9:00 PM ET
-6655099,2026-12-08,Wisconsin,Purdue,0,0,False,pre,9:00 PM ET
-6655277,2026-12-08,Idaho,North Dakota St.,0,0,False,pre,9:00 PM ET
-6655691,2026-12-08,DePaul,Maine,0,0,False,pre,9:00 PM ET
-6655949,2026-12-08,Eastern Wash.,Northwest (WA),0,0,False,pre,9:00 PM ET
-6652580,2026-12-08,San Diego,Southern California,0,0,False,pre,9:30 PM ET
-6653425,2026-12-08,San Jose St.,Long Beach St.,0,0,False,pre,10:00 PM ET
-6653737,2026-12-08,Arizona St.,Mercer,0,0,False,pre,10:00 PM ET
-6655017,2026-12-08,Portland St.,Evergreen St.,0,0,False,pre,10:00 PM ET
-6655887,2026-12-08,San Francisco,Grace (CA),0,0,False,pre,10:00 PM ET
-6655914,2026-12-08,Washington,Southern Utah,0,0,False,pre,10:00 PM ET
+6654875,2026-12-09,Sacred Heart,UMass Lowell,0,0,False,pre,11:00 AM ET
+6654640,2026-12-09,Weber St.,Washington St.,0,0,False,pre,2:00 PM ET
+6655770,2026-12-09,Sam Houston,Denver,0,0,False,pre,4:00 PM ET
+6654156,2026-12-09,Tulane,Dillard,0,0,False,pre,5:00 PM ET
+6651019,2026-12-09,Wofford,Ga. Southern,0,0,False,pre,6:00 PM ET
+6652465,2026-12-09,Pittsburgh,West Virginia,0,0,False,pre,6:00 PM ET
+6652596,2026-12-09,Brown,Wheaton (MA),0,0,False,pre,6:00 PM ET
+6652332,2026-12-09,Kansas City,Eastern Ill.,0,0,False,pre,6:30 PM ET
+6653976,2026-12-09,Georgetown,Rider,0,0,False,pre,6:30 PM ET
+6654040,2026-12-09,Rutgers,Michigan,0,0,False,pre,6:30 PM ET
+6656246,2026-12-09,Temple,Cheyney,0,0,False,pre,6:30 PM ET
+6649394,2026-12-09,East Carolina,Coastal Carolina,0,0,False,pre,7:00 PM ET
+6649692,2026-12-09,Yale,Rhode Island Col.,0,0,False,pre,7:00 PM ET
+6649756,2026-12-09,N.C. A&T,James Madison,0,0,False,pre,7:00 PM ET
+6649886,2026-12-09,Massachusetts,Western Mich.,0,0,False,pre,7:00 PM ET
+6649944,2026-12-09,Central Mich.,Kent St.,0,0,False,pre,7:00 PM ET
+6650080,2026-12-09,Toledo,Eastern Mich.,0,0,False,pre,7:00 PM ET
+6650859,2026-12-09,SIUE,North Dakota,0,0,False,pre,7:00 PM ET
+6652711,2026-12-09,Norfolk St.,Apprentice,0,0,False,pre,7:00 PM ET
+6652899,2026-12-09,Fla. Atlantic,Barry,0,0,False,pre,7:00 PM ET
+6653370,2026-12-09,Georgia St.,Kennesaw St.,0,0,False,pre,7:00 PM ET
+6653598,2026-12-09,George Washington,American,0,0,False,pre,7:00 PM ET
+6653778,2026-12-09,Xavier,Purdue Fort Wayne,0,0,False,pre,7:00 PM ET
+6654138,2026-12-09,Col. of Charleston,Voorhees,0,0,False,pre,7:00 PM ET
+6654857,2026-12-09,Siena,St. Bonaventure,0,0,False,pre,7:00 PM ET
+6654961,2026-12-09,South Fla.,Jacksonville,0,0,False,pre,7:00 PM ET
+6655902,2026-12-09,New Haven,NJIT,0,0,False,pre,7:00 PM ET
+6655964,2026-12-09,Georgia Tech,The Citadel,0,0,False,pre,7:00 PM ET
+6679651,2026-12-09,Cornell,Bry. & Strat. (Syr.),0,0,False,pre,7:00 PM ET
+6679745,2026-12-09,Wright St.,Cornerstone,0,0,False,pre,7:00 PM ET
+6653824,2026-12-09,Marquette,New Hampshire,0,0,False,pre,7:30 PM ET
+6653959,2026-12-09,North Ala.,UT Martin,0,0,False,pre,7:30 PM ET
+6655853,2026-12-09,Louisiana Tech,Ark. Baptist,0,0,False,pre,7:30 PM ET
+6655997,2026-12-09,SFA,UT Arlington,0,0,False,pre,7:30 PM ET
+6666744,2026-12-09,Davidson,Campbell,0,0,False,pre,7:30 PM ET
+6652755,2026-12-09,Baylor,Queens (NC),0,0,False,pre,8:00 PM ET
+6655383,2026-12-09,Murray St.,Ark.-Pine Bluff,0,0,False,pre,8:00 PM ET
+6655426,2026-12-09,Tennessee St.,Oakwood,0,0,False,pre,8:00 PM ET
+6655468,2026-12-09,Southern Ill.,Southeast Mo. St.,0,0,False,pre,8:00 PM ET
+6655516,2026-12-09,Abilene Christian,Hardin-Simmons,0,0,False,pre,8:00 PM ET
+6655967,2026-12-09,Grambling,Jarvis Christian,0,0,False,pre,8:00 PM ET
+6652134,2026-12-09,Maryland,Michigan St.,0,0,False,pre,8:30 PM ET
+6655716,2026-12-09,Duquesne,Robert Morris,0,0,False,pre,8:30 PM ET
+6648941,2026-12-09,Utah,California Baptist,0,0,False,pre,9:00 PM ET
+6650220,2026-12-09,Gonzaga,UIW,0,0,False,pre,9:00 PM ET
+6651758,2026-12-09,Fresno St.,CSUN,0,0,False,pre,9:00 PM ET
+6662030,2026-12-09,Boston College,Northeastern,0,0,False,pre,9:00 PM ET
+6679643,2026-12-09,Oregon,Western Ore.,0,0,False,pre,9:00 PM ET
+6656163,2026-12-09,Pepperdine,Prairie View,0,0,False,pre,9:30 PM ET
+6650985,2026-12-09,BYU,Utah St.,0,0,False,pre,10:00 PM ET
+6651215,2026-12-09,Nevada,LMU (CA),0,0,False,pre,10:00 PM ET
+6653470,2026-12-09,Saint Mary's (CA),New Mexico St.,0,0,False,pre,10:00 PM ET
+6655690,2026-12-09,Sacramento St.,Bethesda (CA),0,0,False,pre,10:00 PM ET

@@ -2013,3 +2013,59 @@ game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,s
 6653397,2026-12-07,Ole Miss,William & Mary,93,72,False,final,8:00 PM ET
 6653043,2026-12-07,Oklahoma,Alabama St.,86,45,False,final,9:00 PM ET
 6655817,2026-12-07,Montana St.,West Coast Baptist,121,49,False,final,9:00 PM ET
+6653120,2026-12-08,UMBC,Bucknell,49,51,False,final,6:00 PM ET
+6651424,2026-12-08,Houston,Alabama,84,78,False,final,6:30 PM ET
+6652651,2026-12-08,St. John's (NY),Wagner,85,55,False,final,6:30 PM ET
+6655767,2026-12-08,Kansas City,Denver,74,77,False,final,6:30 PM ET
+6656103,2026-12-08,Winthrop,Bob Jones,118,66,False,final,6:30 PM ET
+6652018,2026-12-08,Stony Brook,SUNY Canton,95,45,False,final,6:31 PM ET
+6648892,2026-12-08,Lindenwood,Mission U.,109,60,False,final,7:00 PM ET
+6649037,2026-12-08,Manhattan,Loyola Maryland,74,63,False,final,7:00 PM ET
+6650134,2026-12-08,Saint Joseph's,Boston U.,74,63,False,final,7:00 PM ET
+6650485,2026-12-08,UAB,Belmont,62,68,False,final,7:00 PM ET
+6651258,2026-12-08,ETSU,Presbyterian,88,82,False,final,7:00 PM ET
+6651298,2026-12-08,Monmouth,La Salle,68,73,False,final,7:00 PM ET
+6651364,2026-12-08,UConn,Mississippi Val.,86,50,False,final,7:00 PM ET
+6651542,2026-12-08,Wake Forest,Hampton,106,64,False,final,7:00 PM ET
+6652405,2026-12-08,Ball St.,Evansville,67,76,False,final,7:00 PM ET
+6652714,2026-12-08,Providence,Fairfield,93,56,False,final,7:00 PM ET
+6652799,2026-12-08,Chattanooga,Point U.,108,53,False,final,7:00 PM ET
+6652823,2026-12-08,Virginia,Bethune-Cookman,70,42,False,final,7:00 PM ET
+6652938,2026-12-08,Columbia,Hofstra,59,69,False,final,7:00 PM ET
+6652985,2026-12-08,Notre Dame,LIU,80,46,False,final,7:00 PM ET
+6653119,2026-12-08,Holy Cross,JWU (Providence),89,67,False,final,7:00 PM ET
+6653283,2026-12-08,Syracuse,Colgate,81,57,False,final,7:00 PM ET
+6653903,2026-12-08,Minnesota,Illinois,77,91,False,final,7:00 PM ET
+6654492,2026-12-08,Northern Ky.,Defiance,97,54,False,final,7:00 PM ET
+6654509,2026-12-08,Princeton,Bry. & Strat. (Alb.),103,66,False,final,7:00 PM ET
+6655152,2026-12-08,George Mason,Morgan St.,93,64,False,final,7:00 PM ET
+6655734,2026-12-08,Cornell,UAlbany,89,70,False,final,7:00 PM ET
+6656256,2026-12-08,Western Ill.,St. Ambrose,96,61,False,final,7:00 PM ET
+6650649,2026-12-08,Kentucky,Bryant,75,42,False,final,7:30 PM ET
+6653996,2026-12-08,Delaware St.,Binghamton,74,57,False,final,7:30 PM ET
+6655540,2026-12-08,Texas Tech,Omaha,79,38,False,final,7:30 PM ET
+6650683,2026-12-08,TCU,Alabama St.,88,51,False,final,8:00 PM ET
+6650935,2026-12-08,Texas,Jackson St.,83,41,False,final,8:00 PM ET
+6651155,2026-12-08,SMU,UTSA,103,46,False,final,8:00 PM ET
+6651786,2026-12-08,South Dakota St.,Milwaukee,84,76,False,final,8:00 PM ET
+6652809,2026-12-08,Bradley,Green Bay,60,70,False,final,8:00 PM ET
+6653334,2026-12-08,Penn St.,Nebraska,69,98,False,final,8:00 PM ET
+6653335,2026-12-08,Valparaiso,St. Xavier,96,53,False,final,8:00 PM ET
+6653497,2026-12-08,Tarleton St.,UNT Dallas,81,64,False,final,8:00 PM ET
+6655325,2026-12-08,Texas St.,UTRGV,57,51,False,final,8:00 PM ET
+6649820,2026-12-08,Grand Canyon,Northwestern St.,70,54,False,final,9:00 PM ET
+6650330,2026-12-08,Arkansas,Oakland,91,64,False,final,9:00 PM ET
+6651998,2026-12-08,Montana,South Dakota,58,65,False,final,9:00 PM ET
+6652623,2026-12-08,Kansas St.,IU Indy,81,66,False,final,9:00 PM ET
+6653162,2026-12-08,Colorado St.,Queens (NC),88,85,False,final,9:00 PM ET
+6654945,2026-12-08,Duke,Georgia,74,63,False,final,9:00 PM ET
+6655099,2026-12-08,Wisconsin,Purdue,62,65,False,final,9:00 PM ET
+6655277,2026-12-08,Idaho,North Dakota St.,93,68,False,final,9:00 PM ET
+6655691,2026-12-08,DePaul,Maine,74,52,False,final,9:00 PM ET
+6655949,2026-12-08,Eastern Wash.,Northwest (WA),111,84,False,final,9:00 PM ET
+6652580,2026-12-08,San Diego,Southern California,59,66,False,final,9:30 PM ET
+6653425,2026-12-08,San Jose St.,Long Beach St.,80,71,False,final,10:00 PM ET
+6653737,2026-12-08,Arizona St.,Mercer,88,63,False,final,10:00 PM ET
+6655017,2026-12-08,Portland St.,Evergreen St.,102,48,False,final,10:00 PM ET
+6655887,2026-12-08,San Francisco,Grace (CA),111,50,False,final,10:00 PM ET
+6655914,2026-12-08,Washington,Southern Utah,87,63,False,final,10:00 PM ET
