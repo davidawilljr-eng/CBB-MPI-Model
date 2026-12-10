@@ -124,7 +124,7 @@ Bridgewater (VA),odac
 Syracuse,acc
 New Haven,nec
 VCU,atlantic-10
-Little Rock,uac-
+Little Rock,uac
 FIU,cusa
 Sacred Heart,metro
 Coast Guard,newmac
@@ -140,7 +140,7 @@ Jackson St.,swac
 Kennesaw St.,cusa
 Iowa St.,big-12
 Memphis,american
-Eastern Ky.,uac-
+Eastern Ky.,uac
 Boston U.,patriot
 Northeastern,caa
 Prairie View,swac
@@ -201,7 +201,7 @@ Louisiana,sun-belt
 Akron,mac
 Furman,socon
 Bethune-Cookman,swac
-Austin Peay,uac-
+Austin Peay,uac
 Lane,siac
 Arkansas St.,sun-belt
 Toledo,mac
@@ -221,18 +221,18 @@ Valparaiso,mvc
 Western Ill.,ovc
 Utah Valley,big-west
 Western Colo.,rmac
-Tarleton St.,uac-
+Tarleton St.,uac
 Cameron,lone-star
 Tulsa,american
 Tulane,american
 UT Martin,ovc
-UT Arlington,uac-
+UT Arlington,uac
 Northwestern,big-ten
 Binghamton,america-east
 Portland,wcc
 Willamette,nwc
 DePaul,big-east
-West Ga.,uac-
+West Ga.,uac
 North Dakota St.,summit-league
 Minn.-Crookston,nsic
 Bryant,america-east
@@ -265,7 +265,7 @@ Jacksonville St.,cusa
 LaGrange,ccs
 Lamar University,southland
 Schreiner,asc
-Central Ark.,uac-
+Central Ark.,uac
 Oral Roberts,summit-league
 North Texas,american
 UTRGV,southland
@@ -293,7 +293,7 @@ Texas Southern,swac
 Washington St.,pac-12
 Davidson,atlantic-10
 Colorado,big-12
-Abilene Christian,uac-
+Abilene Christian,uac
 New Mexico,mountain-west
 Utah Tech,big-sky
 Fresno St.,pac-12
@@ -335,7 +335,7 @@ Whittier,sciac
 Idaho,big-sky
 George Fox,nwc
 UC Davis,mountain-west
-North Ala.,uac-
+North Ala.,uac
 Colorado St.,pac-12
 Montana St.,big-sky
 Southern Utah,big-sky
@@ -533,3 +533,4 @@ Wheaton (MA),newmac
 Barry,sunshine-state
 Hardin-Simmons,asc
 Western Ore.,great-northwest
+Hawaii Hilo,pacwest
