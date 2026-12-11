@@ -1,21 +1,18 @@
 game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,start_time
-6654925,2026-12-10,Hawaii,Hawaii Hilo,92,70,False,final,12:00 AM ET
-6654174,2026-12-10,Portland,Lamar University,0,0,False,pre,4:00 PM ET
-6654098,2026-12-10,VMI,Bluefield Univ.,0,0,False,pre,6:00 PM ET
-6649067,2026-12-10,Coppin St.,Mount St. Mary's,0,0,False,pre,7:00 PM ET
-6652517,2026-12-10,Illinois St.,Long Beach St.,0,0,False,pre,7:00 PM ET
-6652736,2026-12-10,Iowa,Iowa St.,0,0,False,pre,7:00 PM ET
-6653227,2026-12-10,Delaware,William & Mary,0,0,False,pre,7:00 PM ET
-6653480,2026-12-10,Virginia Tech,UMES,0,0,False,pre,7:00 PM ET
-6653517,2026-12-10,Merrimack,Vermont,0,0,False,pre,7:00 PM ET
-6655444,2026-12-10,Fordham,Bryant,0,0,False,pre,7:00 PM ET
-6661269,2026-12-10,Bellarmine,Spalding,0,0,False,pre,7:00 PM ET
-6654110,2026-12-10,McNeese,Southern Miss.,0,0,False,pre,7:30 PM ET
-6650002,2026-12-10,Austin Peay,Air Force,0,0,False,pre,8:00 PM ET
-6653920,2026-12-10,St. Thomas (MN),UNC Asheville,0,0,False,pre,8:00 PM ET
-6655638,2026-12-10,Rice,Nicholls,0,0,False,pre,8:00 PM ET
-6655642,2026-12-10,Howard,Loyola Chicago,0,0,False,pre,8:00 PM ET
-6655882,2026-12-10,Northern Ariz.,Nelson,0,0,False,pre,8:00 PM ET
-6649133,2026-12-10,Idaho St.,Cal St. Fullerton,0,0,False,pre,9:00 PM ET
-6652432,2026-12-10,Utah Tech,Justice U.,0,0,False,pre,9:00 PM ET
-6650406,2026-12-10,California,Southeastern La.,0,0,False,pre,10:00 PM ET
+6655565,2026-12-11,Evansville,Brescia,0,0,False,pre,12:00 PM ET
+6655773,2026-12-11,UTSA,Denver,0,0,False,pre,12:00 PM ET
+6649671,2026-12-11,Columbia,Army West Point,0,0,False,pre,7:00 PM ET
+6650589,2026-12-11,Liberty,Ky. Christian,0,0,False,pre,7:00 PM ET
+6651460,2026-12-11,NC State,UNC Greensboro,0,0,False,pre,7:00 PM ET
+6654493,2026-12-11,Northern Ky.,South Carolina St.,0,0,False,pre,7:00 PM ET
+6655810,2026-12-11,North Ala.,Cumberland (TN),0,0,False,pre,7:00 PM ET
+6656257,2026-12-11,Western Ill.,Tennessee St.,0,0,False,pre,7:00 PM ET
+6653017,2026-12-11,Drake,N.C. Central,0,0,False,pre,7:30 PM ET
+6653106,2026-12-11,Purdue,Tennessee,0,0,False,pre,8:00 PM ET
+6654070,2026-12-11,Memphis,Grand Canyon,0,0,False,pre,8:00 PM ET
+6656226,2026-12-11,Colorado St.,Wyoming,0,0,False,pre,8:00 PM ET
+6651620,2026-12-11,Kansas St.,Wichita St.,0,0,False,pre,8:30 PM ET
+6654743,2026-12-11,Oregon St.,Lamar University,0,0,False,pre,9:30 PM ET
+6660583,2026-12-11,San Diego,Prairie View,0,0,False,pre,9:30 PM ET
+6652071,2026-12-11,San Diego St.,Montana St.,0,0,False,pre,10:00 PM ET
+6652304,2026-12-11,UC Irvine,UNI,0,0,False,pre,10:00 PM ET
