@@ -1626,7 +1626,7 @@ game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,s
 6655323,2026-11-29,Texas St.,Nicholls,82,61,False,final,5:00 PM ET
 6660558,2026-11-29,Samford,Point U.,108,63,False,final,5:00 PM ET
 6654378,2026-11-29,Ohio St.,Lipscomb,93,71,False,final,5:30 PM ET
-6651953,2026-11-29,Fresno St.,South Dakota St.,81,79,False,final,6:00 PM ET
+6679771,2026-11-29,Fresno St.,South Dakota St.,81,79,False,final,6:00 PM ET
 6653007,2026-11-29,Drake,North Texas,47,62,False,final,6:30 PM ET
 6652706,2026-11-29,Washington,Norfolk St.,68,59,False,final,7:30 PM ET
 6654068,2026-11-29,Grand Canyon,UIW,91,71,False,final,8:00 PM ET
@@ -2142,3 +2142,20 @@ game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,s
 6649133,2026-12-10,Idaho St.,Cal St. Fullerton,51,81,False,final,9:00 PM ET
 6652432,2026-12-10,Utah Tech,Justice U.,110,79,False,final,9:00 PM ET
 6650406,2026-12-10,California,Southeastern La.,77,62,False,final,10:00 PM ET
+6655565,2026-12-11,Evansville,Brescia,105,62,False,final,12:00 PM ET
+6655773,2026-12-11,UTSA,Denver,73,81,False,final,12:00 PM ET
+6649671,2026-12-11,Columbia,Army West Point,88,82,False,final,7:00 PM ET
+6650589,2026-12-11,Liberty,Ky. Christian,118,47,False,final,7:00 PM ET
+6651460,2026-12-11,NC State,UNC Greensboro,80,49,False,final,7:00 PM ET
+6654493,2026-12-11,Northern Ky.,South Carolina St.,82,76,False,final,7:00 PM ET
+6655810,2026-12-11,North Ala.,Cumberland (TN),118,71,False,final,7:00 PM ET
+6656257,2026-12-11,Western Ill.,Tennessee St.,56,70,False,final,7:00 PM ET
+6653017,2026-12-11,Drake,N.C. Central,85,67,False,final,7:30 PM ET
+6653106,2026-12-11,Purdue,Tennessee,90,63,False,final,8:00 PM ET
+6654070,2026-12-11,Memphis,Grand Canyon,78,84,False,final,8:00 PM ET
+6656226,2026-12-11,Colorado St.,Wyoming,88,84,False,final,8:00 PM ET
+6651620,2026-12-11,Kansas St.,Wichita St.,75,69,False,final,8:30 PM ET
+6654743,2026-12-11,Oregon St.,Lamar University,117,90,False,final,9:30 PM ET
+6660583,2026-12-11,San Diego,Prairie View,87,66,False,final,9:30 PM ET
+6652071,2026-12-11,San Diego St.,Montana St.,81,60,False,final,10:00 PM ET
+6652304,2026-12-11,UC Irvine,UNI,89,79,False,final,10:00 PM ET
