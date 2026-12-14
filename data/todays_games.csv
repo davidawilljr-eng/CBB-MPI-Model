@@ -1,39 +1,17 @@
 game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,start_time
-6652993,2026-12-13,Hawaii,Southeastern La.,81,55,False,final,12:00 AM ET
-6655269,2026-12-13,Murray St.,Santa Clara,83,65,False,final,12:00 AM ET
-6649552,2026-12-13,Virginia,Western Caro.,0,0,False,pre,12:00 PM ET
-6652246,2026-12-13,FGCU,Alcorn,0,0,False,pre,12:00 PM ET
-6649338,2026-12-13,West Florida,Navy,0,0,False,pre,1:00 PM ET
-6653481,2026-12-13,Virginia Tech,Radford,0,0,False,pre,1:00 PM ET
-6654365,2026-12-13,App State,East Carolina,0,0,False,pre,1:00 PM ET
-6649294,2026-12-13,Cleveland St.,Penn St.-Altoona,0,0,False,pre,2:00 PM ET
-6651300,2026-12-13,Robert Morris,Monmouth,0,0,False,pre,2:00 PM ET
-6651847,2026-12-13,Georgia,Alabama A&M,0,0,False,pre,2:00 PM ET
-6652581,2026-12-13,Texas Tech,Southern California,0,0,False,pre,2:00 PM ET
-6654888,2026-12-13,UMES,American,0,0,False,pre,2:00 PM ET
-6656129,2026-12-13,Niagara,Mansfield,0,0,False,pre,2:00 PM ET
-6661563,2026-12-13,Akron,Frostburg St.,0,0,False,pre,2:00 PM ET
-6650346,2026-12-13,Utah,Abilene Christian,0,0,False,pre,3:00 PM ET
-6652466,2026-12-13,West Virginia,Coppin St.,0,0,False,pre,3:00 PM ET
-6652946,2026-12-13,Grambling,LSU New Orleans ,0,0,False,pre,3:00 PM ET
-6654299,2026-12-13,Coastal Carolina,CarolinaU,0,0,False,pre,3:00 PM ET
-6655924,2026-12-13,Charlotte,Johnson C. Smith,0,0,False,pre,3:00 PM ET
-6652620,2026-12-13,Houston,LSU,0,0,False,pre,3:30 PM ET
-6652194,2026-12-13,NJIT,Drexel,0,0,False,pre,4:00 PM ET
-6652544,2026-12-13,SIUE,Mo. Baptist,0,0,False,pre,4:00 PM ET
-6653192,2026-12-13,Detroit Mercy,Cleary,0,0,False,pre,4:00 PM ET
-6653518,2026-12-13,Vermont,Northeastern,0,0,False,pre,4:00 PM ET
-6653670,2026-12-13,Auburn,Alabama St.,0,0,False,pre,4:00 PM ET
-6654175,2026-12-13,Portland,Eastern Wash.,0,0,False,pre,4:00 PM ET
-6654382,2026-12-13,Eastern Ky.,Lipscomb,0,0,False,pre,4:00 PM ET
-6655617,2026-12-13,Ohio,Kent St.-Tuscarawas,0,0,False,pre,4:00 PM ET
-6655326,2026-12-13,Texas St.,North Texas,0,0,False,pre,4:30 PM ET
-6649039,2026-12-13,Loyola Maryland,Central Conn. St.,0,0,False,pre,5:00 PM ET
-6652518,2026-12-13,Illinois St.,North Dakota St.,0,0,False,pre,5:00 PM ET
-6654416,2026-12-13,Arkansas,UT Arlington,0,0,False,pre,5:00 PM ET
-6655695,2026-12-13,Sacramento St.,Pepperdine,0,0,False,pre,5:00 PM ET
-6656190,2026-12-13,Fairfield,Le Moyne,0,0,False,pre,5:00 PM ET
-6652738,2026-12-13,Iowa,Western Ill.,0,0,False,pre,6:00 PM ET
-6655196,2026-12-13,Iowa St.,N.C. Central,0,0,False,pre,6:00 PM ET
-6654111,2026-12-13,LMU (CA),McNeese,0,0,False,pre,7:00 PM ET
-6654427,2026-12-13,Washington,UCLA,0,0,False,pre,8:00 PM ET
+6653164,2026-12-14,Sacred Heart,Queens (NC),0,0,False,pre,11:00 AM ET
+6655883,2026-12-14,Northern Ariz.,Justice U.,0,0,False,pre,12:00 PM ET
+6655890,2026-12-14,Mercyhurst,Mount Aloysius,0,0,False,pre,12:00 PM ET
+6649822,2026-12-14,UT Martin,Northwestern St.,0,0,False,pre,7:00 PM ET
+6652675,2026-12-14,Howard,Towson,0,0,False,pre,7:00 PM ET
+6653882,2026-12-14,Cincinnati,Stetson,0,0,False,pre,7:00 PM ET
+6650487,2026-12-14,Belmont,Col. of Charleston,0,0,False,pre,7:30 PM ET
+6651622,2026-12-14,Wichita St.,Cameron,0,0,False,pre,7:30 PM ET
+6651959,2026-12-14,South Dakota St.,Buena Vista,0,0,False,pre,8:00 PM ET
+6679772,2026-12-14,Southern Miss.,Tuskegee,0,0,False,pre,8:00 PM ET
+6656105,2026-12-14,Wyoming,Winthrop,0,0,False,pre,8:30 PM ET
+6648943,2026-12-14,UC Davis,California Baptist,0,0,False,pre,9:00 PM ET
+6652433,2026-12-14,Utah Tech,Denver,0,0,False,pre,9:00 PM ET
+6654112,2026-12-14,Santa Clara,McNeese,0,0,False,pre,9:00 PM ET
+6653738,2026-12-14,Oregon St.,Arizona St.,0,0,False,pre,10:00 PM ET
+6654686,2026-12-14,Stanford,Northern Colo.,0,0,False,pre,10:00 PM ET
