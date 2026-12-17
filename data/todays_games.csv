@@ -1,54 +1,19 @@
 game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,start_time
-6653804,2026-12-16,Jacksonville St.,Reinhardt,93,50,False,final,12:00 PM ET
-6655640,2026-12-16,Rice,Biblical Stud. (TX),74,64,False,final,12:00 PM ET
-6656361,2026-12-16,Ark.-Pine Bluff,Ecclesia,128,70,False,final,12:00 PM ET
-6652782,2026-12-16,Columbia,Norfolk St.,0,0,False,pre,6:00 PM ET
-6654469,2026-12-16,Georgia,West Ga.,0,0,False,pre,6:00 PM ET
-6660599,2026-12-16,UMass Lowell,Fisher,0,0,False,pre,6:00 PM ET
-6650290,2026-12-16,Temple,Dartmouth,0,0,False,pre,6:30 PM ET
-6650781,2026-12-16,Buffalo,Akron,0,0,False,pre,6:30 PM ET
-6653339,2026-12-16,Penn St.,UT Martin,0,0,False,pre,6:30 PM ET
-6654227,2026-12-16,Furman,Tenn. Wesleyan,0,0,False,pre,6:30 PM ET
-6654876,2026-12-16,Georgetown,Sacred Heart,0,0,False,pre,6:30 PM ET
-6661824,2026-12-16,Rutgers,Saint Peter's,0,0,False,pre,6:30 PM ET
-6649284,2026-12-16,Butler,USC Upstate,0,0,False,pre,7:00 PM ET
-6649340,2026-12-16,West Florida,Alabama St.,0,0,False,pre,7:00 PM ET
-6649750,2026-12-16,James Madison,Georgia St.,0,0,False,pre,7:00 PM ET
-6649940,2026-12-16,Bowling Green,Miami (OH),0,0,False,pre,7:00 PM ET
-6650137,2026-12-16,Saint Joseph's,UMES,0,0,False,pre,7:00 PM ET
-6650264,2026-12-16,Miami (FL),Alcorn,0,0,False,pre,7:00 PM ET
-6650332,2026-12-16,Toledo,Oakland,0,0,False,pre,7:00 PM ET
-6650513,2026-12-16,Syracuse,Canisius,0,0,False,pre,7:00 PM ET
-6651428,2026-12-16,South Fla.,Alabama,0,0,False,pre,7:00 PM ET
-6651909,2026-12-16,UCF,FIU,0,0,False,pre,7:00 PM ET
-6652260,2026-12-16,Florida St.,Jacksonville,0,0,False,pre,7:00 PM ET
-6652406,2026-12-16,Ball St.,Ohio,0,0,False,pre,7:00 PM ET
-6652467,2026-12-16,West Virginia,Northern Ariz.,0,0,False,pre,7:00 PM ET
-6652898,2026-12-16,Ga. Southern,Coastal Carolina,0,0,False,pre,7:00 PM ET
-6653166,2026-12-16,Queens (NC),UNC Asheville,0,0,False,pre,7:00 PM ET
-6653312,2026-12-16,Elon,Longwood,0,0,False,pre,7:00 PM ET
-6653883,2026-12-16,Wright St.,Stetson,0,0,False,pre,7:00 PM ET
-6654664,2026-12-16,Marshall,Old Dominion,0,0,False,pre,7:00 PM ET
-6655505,2026-12-16,Hampton,Mid-Atlantic Christ.,0,0,False,pre,7:00 PM ET
-6656053,2026-12-16,St. Bonaventure,UAlbany,0,0,False,pre,7:00 PM ET
-6656136,2026-12-16,North Florida,Charleston So.,0,0,False,pre,7:00 PM ET
-6661318,2026-12-16,The Citadel,Toccoa Falls,0,0,False,pre,7:00 PM ET
-6652802,2026-12-16,Chattanooga,South Carolina St.,0,0,False,pre,7:30 PM ET
-6654383,2026-12-16,Western Ky.,Lipscomb,0,0,False,pre,7:30 PM ET
-6649205,2026-12-16,Louisiana,ULM,0,0,False,pre,8:00 PM ET
-6652917,2026-12-16,Oklahoma St.,Oral Roberts,0,0,False,pre,8:00 PM ET
-6653108,2026-12-16,Tennessee,Morehead St.,0,0,False,pre,8:00 PM ET
-6653211,2026-12-16,Southern Ind.,Bellarmine,0,0,False,pre,8:00 PM ET
-6654315,2026-12-16,Arkansas St.,South Alabama,0,0,False,pre,8:00 PM ET
-6654545,2026-12-16,Northwestern,Mercyhurst,0,0,False,pre,8:00 PM ET
-6656017,2026-12-16,North Texas,Winthrop,0,0,False,pre,8:00 PM ET
-6653908,2026-12-16,Minnesota,Texas Southern,0,0,False,pre,8:30 PM ET
-6655267,2026-12-16,Troy,Louisiana Tech,0,0,False,pre,8:30 PM ET
-6655327,2026-12-16,Texas St.,San Francisco,0,0,False,pre,8:30 PM ET
-6650348,2026-12-16,Utah,Portland,0,0,False,pre,9:00 PM ET
-6650937,2026-12-16,Texas,Memphis,0,0,False,pre,9:00 PM ET
-6653446,2026-12-16,Boise St.,Utah Valley,0,0,False,pre,9:00 PM ET
-6654713,2026-12-16,Louisville,LIU,0,0,False,pre,9:00 PM ET
-6655777,2026-12-16,Denver,Colo. Christian,0,0,False,pre,9:00 PM ET
-6656007,2026-12-16,UTEP,UT Permian Basin,0,0,False,pre,9:00 PM ET
-6654437,2026-12-16,Oregon,Southern U.,0,0,False,pre,10:30 PM ET
+6652630,2026-12-17,IU Indy,Judson (IL),0,0,False,pre,2:00 PM ET
+6652519,2026-12-17,Murray St.,Illinois St.,0,0,False,pre,6:00 PM ET
+6649071,2026-12-17,Liberty,Coppin St.,0,0,False,pre,7:00 PM ET
+6649416,2026-12-17,Wagner,Manhattan,0,0,False,pre,7:00 PM ET
+6649611,2026-12-17,Texas A&M,Holy Cross,0,0,False,pre,7:00 PM ET
+6650055,2026-12-17,Nebraska,Mount St. Mary's,0,0,False,pre,7:00 PM ET
+6652427,2026-12-17,UAB,Middle Tenn.,0,0,False,pre,7:30 PM ET
+6655700,2026-12-17,Central Ark.,Champion Chris.,0,0,False,pre,7:30 PM ET
+6650863,2026-12-17,North Dakota,Green Bay,0,0,False,pre,8:00 PM ET
+6654947,2026-12-17,Duke,Grambling,0,0,False,pre,8:00 PM ET
+6655772,2026-12-17,Howard,N.C. A&T,0,0,False,pre,8:00 PM ET
+6653604,2026-12-17,Houston Christian,Nicholls,0,0,False,pre,8:30 PM ET
+6656095,2026-12-17,New Mexico St.,Southwest (NM),0,0,False,pre,8:30 PM ET
+6650156,2026-12-17,UC Davis,Idaho St.,0,0,False,pre,9:00 PM ET
+6652741,2026-12-17,Iowa,Bethune-Cookman,0,0,False,pre,9:00 PM ET
+6653048,2026-12-17,Oklahoma,Jackson St.,0,0,False,pre,9:00 PM ET
+6655950,2026-12-17,Eastern Wash.,Seattle Pacific,0,0,False,pre,9:00 PM ET
+6660623,2026-12-17,Oregon St.,Cleveland St.,0,0,False,pre,9:30 PM ET
