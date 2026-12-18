@@ -2410,4 +2410,22 @@ game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,s
 6654713,2026-12-16,Louisville,LIU,73,57,False,final,9:00 PM ET
 6655777,2026-12-16,Denver,Colo. Christian,71,40,False,final,9:00 PM ET
 6656007,2026-12-16,UTEP,UT Permian Basin,87,63,False,final,9:00 PM ET
-6654437,2026-12-16,Oregon,Southern U.,100,85,False,final,10:30 PM ET
+6654437,2026-12-16,Oregon,Southern U.,100,84,False,final,10:30 PM ET
+6652630,2026-12-17,IU Indy,Judson (IL),122,61,False,final,2:00 PM ET
+6652519,2026-12-17,Murray St.,Illinois St.,95,69,False,final,6:00 PM ET
+6649071,2026-12-17,Liberty,Coppin St.,81,62,False,final,7:00 PM ET
+6649416,2026-12-17,Wagner,Manhattan,71,81,False,final,7:00 PM ET
+6649611,2026-12-17,Texas A&M,Holy Cross,86,70,False,final,7:00 PM ET
+6650055,2026-12-17,Nebraska,Mount St. Mary's,105,47,False,final,7:00 PM ET
+6652427,2026-12-17,UAB,Middle Tenn.,70,83,False,final,7:30 PM ET
+6655700,2026-12-17,Central Ark.,Champion Chris.,123,54,False,final,7:30 PM ET
+6650863,2026-12-17,North Dakota,Green Bay,87,80,False,final,8:00 PM ET
+6654947,2026-12-17,Duke,Grambling,99,64,False,final,8:00 PM ET
+6655772,2026-12-17,Howard,N.C. A&T,82,56,False,final,8:00 PM ET
+6653604,2026-12-17,Houston Christian,Nicholls,85,61,False,final,8:30 PM ET
+6656095,2026-12-17,New Mexico St.,Southwest (NM),115,55,False,final,8:30 PM ET
+6650156,2026-12-17,UC Davis,Idaho St.,83,58,False,final,9:00 PM ET
+6652741,2026-12-17,Iowa,Bethune-Cookman,66,58,False,final,9:00 PM ET
+6653048,2026-12-17,Oklahoma,Jackson St.,100,58,False,final,9:00 PM ET
+6655950,2026-12-17,Eastern Wash.,Seattle Pacific,91,68,False,final,9:00 PM ET
+6660623,2026-12-17,Oregon St.,Cleveland St.,107,76,False,final,9:30 PM ET

@@ -1,19 +1,42 @@
 game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,start_time
-6652630,2026-12-17,IU Indy,Judson (IL),0,0,False,pre,2:00 PM ET
-6652519,2026-12-17,Murray St.,Illinois St.,0,0,False,pre,6:00 PM ET
-6649071,2026-12-17,Liberty,Coppin St.,0,0,False,pre,7:00 PM ET
-6649416,2026-12-17,Wagner,Manhattan,0,0,False,pre,7:00 PM ET
-6649611,2026-12-17,Texas A&M,Holy Cross,0,0,False,pre,7:00 PM ET
-6650055,2026-12-17,Nebraska,Mount St. Mary's,0,0,False,pre,7:00 PM ET
-6652427,2026-12-17,UAB,Middle Tenn.,0,0,False,pre,7:30 PM ET
-6655700,2026-12-17,Central Ark.,Champion Chris.,0,0,False,pre,7:30 PM ET
-6650863,2026-12-17,North Dakota,Green Bay,0,0,False,pre,8:00 PM ET
-6654947,2026-12-17,Duke,Grambling,0,0,False,pre,8:00 PM ET
-6655772,2026-12-17,Howard,N.C. A&T,0,0,False,pre,8:00 PM ET
-6653604,2026-12-17,Houston Christian,Nicholls,0,0,False,pre,8:30 PM ET
-6656095,2026-12-17,New Mexico St.,Southwest (NM),0,0,False,pre,8:30 PM ET
-6650156,2026-12-17,UC Davis,Idaho St.,0,0,False,pre,9:00 PM ET
-6652741,2026-12-17,Iowa,Bethune-Cookman,0,0,False,pre,9:00 PM ET
-6653048,2026-12-17,Oklahoma,Jackson St.,0,0,False,pre,9:00 PM ET
-6655950,2026-12-17,Eastern Wash.,Seattle Pacific,0,0,False,pre,9:00 PM ET
-6660623,2026-12-17,Oregon St.,Cleveland St.,0,0,False,pre,9:30 PM ET
+6653837,2026-12-18,Youngstown St.,Penn St.-Shenango,46,22,False,live,11:00 AM ET
+6655682,2026-12-18,UIC,Charlotte,0,0,False,pre,12:00 PM ET
+6656362,2026-12-18,Ark.-Pine Bluff,Champion Chris.,0,0,False,pre,12:00 PM ET
+6652909,2026-12-18,Fla. Atlantic,Loyola Chicago,0,0,False,pre,2:00 PM ET
+6654766,2026-12-18,Charleston So.,Piedmont,0,0,False,pre,2:00 PM ET
+6651219,2026-12-18,Nevada,Colorado St.,0,0,False,pre,4:30 PM ET
+6654129,2026-12-18,Vanderbilt,Southern Ind.,0,0,False,pre,5:00 PM ET
+6650709,2026-12-18,Indiana,Missouri,0,0,False,pre,5:30 PM ET
+6649526,2026-12-18,Gardner-Webb,Toccoa Falls,0,0,False,pre,6:00 PM ET
+6650462,2026-12-18,Florida,Grand Canyon,0,0,False,pre,6:00 PM ET
+6653997,2026-12-18,Niagara,Binghamton,0,0,False,pre,6:30 PM ET
+6652024,2026-12-18,Stony Brook,New Haven,0,0,False,pre,6:31 PM ET
+6649041,2026-12-18,Loyola Maryland,FDU,0,0,False,pre,7:00 PM ET
+6649396,2026-12-18,East Carolina,Campbell,0,0,False,pre,7:00 PM ET
+6649674,2026-12-18,Bucknell,Immaculata,0,0,False,pre,7:00 PM ET
+6650775,2026-12-18,Western Mich.,Great Lake Christian,0,0,False,pre,7:00 PM ET
+6650969,2026-12-18,Saint Peter's,Le Moyne,0,0,False,pre,7:00 PM ET
+6651960,2026-12-18,Eastern Ky.,South Dakota St.,0,0,False,pre,7:00 PM ET
+6652545,2026-12-18,Valparaiso,SIUE,0,0,False,pre,7:00 PM ET
+6652786,2026-12-18,Norfolk St.,Virginia-Lynchburg,0,0,False,pre,7:00 PM ET
+6653024,2026-12-18,Drake,Davidson,0,0,False,pre,7:00 PM ET
+6653371,2026-12-18,Pittsburgh,Georgia St.,0,0,False,pre,7:00 PM ET
+6654053,2026-12-18,Richmond,William & Mary,0,0,False,pre,7:00 PM ET
+6654141,2026-12-18,Col. of Charleston,Northern Colo.,0,0,False,pre,7:00 PM ET
+6654393,2026-12-18,La Salle,Delaware Valley,0,0,False,pre,7:00 PM ET
+6651624,2026-12-18,Wichita St.,South Carolina St.,0,0,False,pre,7:30 PM ET
+6654157,2026-12-18,Tulane,Mississippi Val.,0,0,False,pre,7:30 PM ET
+6650833,2026-12-18,LSU,High Point,0,0,False,pre,8:00 PM ET
+6652276,2026-12-18,Bradley,Belmont,0,0,False,pre,8:00 PM ET
+6652305,2026-12-18,Southern Ill.,UNI,0,0,False,pre,8:00 PM ET
+6653622,2026-12-18,Kansas St.,Little Rock,0,0,False,pre,8:00 PM ET
+6654402,2026-12-18,UC Riverside,Utah Tech,0,0,False,pre,8:00 PM ET
+6650577,2026-12-18,Air Force,Alabama St.,0,0,False,pre,8:30 PM ET
+6653720,2026-12-18,UC Santa Barbara,Weber St.,0,0,False,pre,9:00 PM ET
+6655941,2026-12-18,Montana,Pepperdine,0,0,False,pre,9:00 PM ET
+6656086,2026-12-18,Idaho,Northwest Indian,0,0,False,pre,9:00 PM ET
+6655374,2026-12-18,Iowa St.,Missouri St.,0,0,False,pre,9:30 PM ET
+6653472,2026-12-18,Saint Mary's (CA),Iona,0,0,False,pre,10:00 PM ET
+6655308,2026-12-18,Stanford,San Jose St.,0,0,False,pre,10:00 PM ET
+6663037,2026-12-18,UC Irvine,New Mexico,0,0,False,pre,10:00 PM ET
+6654750,2026-12-18,Pacific,Southern U.,0,0,False,pre,11:00 PM ET
