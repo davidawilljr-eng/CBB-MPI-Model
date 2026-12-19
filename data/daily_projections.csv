@@ -1,42 +1,90 @@
 Time (ET),Away Team,Home Team,Projected Winner,Spread,Win Prob %,Projected Score
-11:00 AM ET,Penn St.-Shenango,Youngstown St.,Youngstown St.,Youngstown St. -0.1,50.5,Penn St.-Shenango 72 - Youngstown St. 72
-12:00 PM ET,Charlotte,UIC,UIC,UIC -1.2,54.3,Charlotte 71 - UIC 72
-12:00 PM ET,Champion Chris.,Ark.-Pine Bluff,Champion Chris.,Champion Chris. -8.7,78.5,Champion Chris. 76 - Ark.-Pine Bluff 68
-2:00 PM ET,Loyola Chicago,Fla. Atlantic,Fla. Atlantic,Fla. Atlantic -1.3,54.7,Loyola Chicago 71 - Fla. Atlantic 73
-2:00 PM ET,Piedmont,Charleston So.,Piedmont,Piedmont -2.7,59.7,Piedmont 73 - Charleston So. 70
-4:30 PM ET,Colorado St.,Nevada,Nevada,Nevada -6.9,73.6,Colorado St. 68 - Nevada 75
-5:00 PM ET,Southern Ind.,Vanderbilt,Vanderbilt,Vanderbilt -25.0,98.9,Southern Ind. 59 - Vanderbilt 84
-5:30 PM ET,Missouri,Indiana,Indiana,Indiana -9.0,79.2,Missouri 67 - Indiana 76
-6:00 PM ET,Toccoa Falls,Gardner-Webb,Toccoa Falls,Toccoa Falls -4.2,64.7,Toccoa Falls 74 - Gardner-Webb 70
-6:00 PM ET,Grand Canyon,Florida,Florida,Florida -11.7,85.7,Grand Canyon 66 - Florida 78
-6:30 PM ET,Binghamton,Niagara,Niagara,Niagara -2.2,57.8,Binghamton 70 - Niagara 73
-6:31 PM ET,New Haven,Stony Brook,Stony Brook,Stony Brook -11.5,85.1,New Haven 66 - Stony Brook 78
-7:00 PM ET,FDU,Loyola Maryland,Loyola Maryland,Loyola Maryland -0.8,52.8,FDU 72 - Loyola Maryland 72
-7:00 PM ET,Campbell,East Carolina,East Carolina,East Carolina -2.0,57.1,Campbell 71 - East Carolina 73
-7:00 PM ET,Immaculata,Bucknell,Immaculata,Immaculata -4.6,66.3,Immaculata 74 - Bucknell 70
-7:00 PM ET,Great Lake Christian,Western Mich.,Western Mich.,Western Mich. -3.3,61.8,Great Lake Christian 70 - Western Mich. 74
-7:00 PM ET,Le Moyne,Saint Peter's,Saint Peter's,Saint Peter's -3.5,62.5,Le Moyne 70 - Saint Peter's 74
-7:00 PM ET,South Dakota St.,Eastern Ky.,Eastern Ky.,Eastern Ky. -5.0,67.6,South Dakota St. 69 - Eastern Ky. 74
-7:00 PM ET,SIUE,Valparaiso,Valparaiso,Valparaiso -8.8,78.9,SIUE 68 - Valparaiso 76
-7:00 PM ET,Virginia-Lynchburg,Norfolk St.,Virginia-Lynchburg,Virginia-Lynchburg -7.4,74.9,Virginia-Lynchburg 76 - Norfolk St. 68
-7:00 PM ET,Davidson,Drake,Davidson,Davidson -1.5,55.5,Davidson 73 - Drake 71
-7:00 PM ET,Georgia St.,Pittsburgh,Pittsburgh,Pittsburgh -15.9,92.5,Georgia St. 64 - Pittsburgh 80
-7:00 PM ET,William & Mary,Richmond,Richmond,Richmond -6.2,71.5,William & Mary 68 - Richmond 75
-7:00 PM ET,Northern Colo.,Col. of Charleston,Col. of Charleston,Col. of Charleston -7.0,73.7,Northern Colo. 68 - Col. of Charleston 75
-7:00 PM ET,Delaware Valley,La Salle,La Salle,La Salle -1.4,55.1,Delaware Valley 71 - La Salle 73
-7:30 PM ET,South Carolina St.,Wichita St.,Wichita St.,Wichita St. -18.3,95.2,South Carolina St. 62 - Wichita St. 81
-7:30 PM ET,Mississippi Val.,Tulane,Tulane,Tulane -10.5,83.1,Mississippi Val. 67 - Tulane 77
-8:00 PM ET,High Point,LSU,LSU,LSU -10.3,82.6,High Point 66 - LSU 77
-8:00 PM ET,Belmont,Bradley,Belmont,Belmont -2.2,57.9,Belmont 73 - Bradley 71
-8:00 PM ET,UNI,Southern Ill.,Southern Ill.,Southern Ill. -6.1,71.0,UNI 69 - Southern Ill. 75
-8:00 PM ET,Little Rock,Kansas St.,Kansas St.,Kansas St. -6.7,72.8,Little Rock 68 - Kansas St. 75
-8:00 PM ET,Utah Tech,UC Riverside,UC Riverside,UC Riverside -3.2,61.5,Utah Tech 70 - UC Riverside 73
-8:30 PM ET,Alabama St.,Air Force,Air Force,Air Force -8.2,77.2,Alabama St. 68 - Air Force 76
-9:00 PM ET,Weber St.,UC Santa Barbara,UC Santa Barbara,UC Santa Barbara -13.9,89.6,Weber St. 65 - UC Santa Barbara 79
-9:00 PM ET,Pepperdine,Montana,Pepperdine,Pepperdine -2.0,57.2,Pepperdine 73 - Montana 71
-9:00 PM ET,Northwest Indian,Idaho,Northwest Indian,Northwest Indian -1.3,54.6,Northwest Indian 73 - Idaho 71
-9:30 PM ET,Missouri St.,Iowa St.,Iowa St.,Iowa St. -23.6,98.4,Missouri St. 60 - Iowa St. 84
-10:00 PM ET,Iona,Saint Mary's (CA),Saint Mary's (CA),Saint Mary's (CA) -13.8,89.6,Iona 65 - Saint Mary's (CA) 79
-10:00 PM ET,San Jose St.,Stanford,Stanford,Stanford -8.7,78.6,San Jose St. 67 - Stanford 76
-10:00 PM ET,New Mexico,UC Irvine,New Mexico,New Mexico -3.5,62.6,New Mexico 73 - UC Irvine 70
-11:00 PM ET,Southern U.,Pacific,Pacific,Pacific -12.7,87.6,Southern U. 66 - Pacific 78
+12:00 PM ET,Providence,Syracuse,Syracuse,Syracuse -2.2,57.9,Providence 71 - Syracuse 73
+12:00 PM ET,Chicago St.,South Dakota,South Dakota,South Dakota -4.2,64.9,Chicago St. 70 - South Dakota 74
+12:00 PM ET,Kansas,Ohio St.,Kansas,Kansas -3.9,63.8,Kansas 74 - Ohio St. 70
+12:00 PM ET,Seton Hall,Georgetown,Georgetown,Georgetown -0.9,53.2,Seton Hall 72 - Georgetown 73
+12:00 PM ET,Mercyhurst,St. Bonaventure,St. Bonaventure,St. Bonaventure -14.7,91.0,Mercyhurst 65 - St. Bonaventure 80
+1:00 PM ET,Tennessee Tech,The Citadel,Tennessee Tech,Tennessee Tech -1.5,55.3,Tennessee Tech 73 - The Citadel 72
+1:00 PM ET,Rhode Island,Northeastern,Rhode Island,Rhode Island -2.3,58.2,Rhode Island 73 - Northeastern 71
+1:00 PM ET,Monmouth,Penn,Penn,Penn -8.5,77.9,Monmouth 67 - Penn 75
+1:00 PM ET,South Carolina,Maryland,Maryland,Maryland -2.4,58.8,South Carolina 71 - Maryland 73
+1:00 PM ET,Stonehill,Massachusetts,Massachusetts,Massachusetts -9.5,80.7,Stonehill 67 - Massachusetts 77
+1:00 PM ET,Ball St.,Miami (OH),Miami (OH),Miami (OH) -8.9,79.2,Ball St. 68 - Miami (OH) 77
+1:00 PM ET,Murray St.,Indiana St.,Murray St.,Murray St. -8.1,76.8,Murray St. 75 - Indiana St. 67
+1:00 PM ET,Franklin Pierce,Delaware St.,Franklin Pierce,Franklin Pierce -4.8,67.0,Franklin Pierce 74 - Delaware St. 70
+1:30 PM ET,Eastern Mich.,Louisville,Louisville,Louisville -16.2,92.9,Eastern Mich. 63 - Louisville 80
+2:00 PM ET,Coppin St.,Saint Joseph's,Saint Joseph's,Saint Joseph's -15.6,92.1,Coppin St. 64 - Saint Joseph's 80
+2:00 PM ET,West Florida,West Ga.,West Ga.,West Ga. -10.3,82.6,West Florida 67 - West Ga. 77
+2:00 PM ET,Buffalo,Ohio,Ohio,Ohio -5.0,67.6,Buffalo 69 - Ohio 74
+2:00 PM ET,Radford,UNCW,UNCW,UNCW -7.8,76.1,Radford 68 - UNCW 76
+2:00 PM ET,Mercer,Chattanooga,Chattanooga,Chattanooga -5.2,68.3,Mercer 69 - Chattanooga 74
+2:00 PM ET,Tarleton St.,FGCU,Tarleton St.,Tarleton St. -0.3,51.2,Tarleton St. 72 - FGCU 72
+2:00 PM ET,Kuyper,Purdue Fort Wayne,Kuyper,Kuyper -2.9,60.3,Kuyper 73 - Purdue Fort Wayne 70
+2:00 PM ET,Abilene Christian,Stetson,Abilene Christian,Abilene Christian -3.2,61.6,Abilene Christian 74 - Stetson 70
+2:00 PM ET,Presbyterian,Navy,Navy,Navy -0.4,51.3,Presbyterian 71 - Navy 72
+2:00 PM ET,Kennesaw St.,South Fla.,South Fla.,South Fla. -7.8,76.2,Kennesaw St. 68 - South Fla. 76
+2:00 PM ET,UMES,Hampton,Hampton,Hampton -8.5,78.1,UMES 67 - Hampton 76
+2:00 PM ET,Wright St.,Temple,Temple,Temple -0.6,52.2,Wright St. 72 - Temple 72
+2:00 PM ET,Bowling Green,Akron,Akron,Akron -5.2,68.2,Bowling Green 69 - Akron 74
+2:30 PM ET,Kentucky,North Carolina,North Carolina,North Carolina -3.3,61.8,Kentucky 70 - North Carolina 73
+2:30 PM ET,Lafayette,Penn St.,Penn St.,Penn St. -13.0,88.1,Lafayette 65 - Penn St. 78
+2:30 PM ET,Texas Southern,Texas St.,Texas St.,Texas St. -17.2,94.1,Texas Southern 63 - Texas St. 81
+3:00 PM ET,Lindenwood,Kansas City,Kansas City,Kansas City -5.3,68.4,Lindenwood 69 - Kansas City 74
+3:00 PM ET,Georgia Tech,Butler,Butler,Butler -6.5,72.4,Georgia Tech 69 - Butler 75
+3:00 PM ET,James Madison,Southern Miss.,James Madison,James Madison -2.3,58.2,James Madison 73 - Southern Miss. 71
+3:00 PM ET,Bellarmine,Austin Peay,Austin Peay,Austin Peay -6.9,73.4,Bellarmine 69 - Austin Peay 76
+3:00 PM ET,Eastern Ill.,NIU,NIU,NIU -10.2,82.3,Eastern Ill. 67 - NIU 78
+3:00 PM ET,Ga. Southern,Arkansas St.,Arkansas St.,Arkansas St. -8.0,76.6,Ga. Southern 69 - Arkansas St. 77
+3:00 PM ET,Morgan St.,Longwood,Longwood,Longwood -10.3,82.6,Morgan St. 67 - Longwood 77
+3:00 PM ET,Champion Chris.,UT Martin,UT Martin,UT Martin -0.7,52.5,Champion Chris. 71 - UT Martin 72
+3:00 PM ET,VCU,Mississippi St.,Mississippi St.,Mississippi St. -2.6,59.4,VCU 71 - Mississippi St. 73
+3:00 PM ET,Rice,Denver,Denver,Denver -1.1,54.0,Rice 72 - Denver 73
+3:30 PM ET,UNLV,SMU,SMU,SMU -6.9,73.5,UNLV 68 - SMU 75
+3:30 PM ET,West Virginia,Wake Forest,West Virginia,West Virginia -0.9,53.2,West Virginia 72 - Wake Forest 71
+3:30 PM ET,George Mason,Towson,George Mason,George Mason -1.0,53.7,George Mason 72 - Towson 71
+4:00 PM ET,Marshall,Louisiana,Marshall,Marshall -3.1,61.0,Marshall 73 - Louisiana 70
+4:00 PM ET,Western Caro.,Furman,Furman,Furman -6.3,71.6,Western Caro. 70 - Furman 76
+4:00 PM ET,St. Joseph's (Brkln),Yale,Yale,Yale -0.9,53.4,St. Joseph's (Brkln) 70 - Yale 71
+4:00 PM ET,UNC Greensboro,ETSU,ETSU,ETSU -5.9,70.5,UNC Greensboro 69 - ETSU 75
+4:00 PM ET,UAlbany,Drexel,Drexel,Drexel -10.1,82.1,UAlbany 67 - Drexel 77
+4:00 PM ET,Queens (NC),North Ala.,North Ala.,North Ala. -5.1,67.9,Queens (NC) 70 - North Ala. 76
+4:00 PM ET,App State,Louisiana Tech,Louisiana Tech,Louisiana Tech -1.7,56.1,App State 71 - Louisiana Tech 73
+4:00 PM ET,Wisconsin,Auburn,Auburn,Auburn -9.5,80.5,Wisconsin 67 - Auburn 77
+4:30 PM ET,McNeese,Northwestern St.,McNeese,McNeese -1.4,54.9,McNeese 73 - Northwestern St. 71
+4:30 PM ET,Jacksonville,Southern California,Southern California,Southern California -16.8,93.7,Jacksonville 64 - Southern California 81
+4:30 PM ET,Alabama A&M,Tennessee St.,Tennessee St.,Tennessee St. -7.4,74.9,Alabama A&M 68 - Tennessee St. 75
+4:30 PM ET,LSU New Orleans ,Houston Christian,Houston Christian,Houston Christian -7.7,75.9,LSU New Orleans  68 - Houston Christian 75
+4:30 PM ET,Quinnipiac,UCLA,UCLA,UCLA -23.3,98.3,Quinnipiac 60 - UCLA 84
+4:30 PM ET,Lamar University,A&M-Corpus Christi,A&M-Corpus Christi,A&M-Corpus Christi -0.9,53.1,Lamar University 72 - A&M-Corpus Christi 72
+4:30 PM ET,Morehead St.,UNC Asheville,UNC Asheville,UNC Asheville -4.6,66.2,Morehead St. 69 - UNC Asheville 74
+4:30 PM ET,Sacramento St.,Fresno St.,Fresno St.,Fresno St. -9.2,79.9,Sacramento St. 68 - Fresno St. 77
+4:33 PM ET,Coastal Carolina,Troy,Troy,Troy -1.3,54.6,Coastal Carolina 71 - Troy 73
+5:00 PM ET,Holy Cross,TCU,TCU,TCU -25.4,99.0,Holy Cross 60 - TCU 85
+5:00 PM ET,Nicholls,UIW,UIW,UIW -4.7,66.7,Nicholls 70 - UIW 75
+5:00 PM ET,Southeast Mo. St.,Lipscomb,Lipscomb,Lipscomb -5.3,68.6,Southeast Mo. St. 69 - Lipscomb 74
+5:15 PM ET,Gonzaga,Michigan St.,Michigan St.,Michigan St. -4.0,64.0,Gonzaga 70 - Michigan St. 74
+5:30 PM ET,Colorado,Purdue,Purdue,Purdue -7.1,74.1,Colorado 68 - Purdue 75
+5:30 PM ET,SFA,UTRGV,UTRGV,UTRGV -0.8,52.7,SFA 71 - UTRGV 72
+6:00 PM ET,Southeastern La.,East Texas A&M,East Texas A&M,East Texas A&M -3.7,63.1,Southeastern La. 70 - East Texas A&M 74
+6:00 PM ET,Dayton,Liberty,Dayton,Dayton -2.6,59.3,Dayton 73 - Liberty 71
+6:00 PM ET,Wofford,Samford,Samford,Samford -3.8,63.5,Wofford 70 - Samford 73
+6:00 PM ET,San Francisco,George Washington,George Washington,George Washington -6.8,73.2,San Francisco 68 - George Washington 75
+6:00 PM ET,North Florida,UT Arlington,UT Arlington,UT Arlington -7.3,74.7,North Florida 68 - UT Arlington 76
+6:00 PM ET,Old Dominion,South Alabama,Old Dominion,Old Dominion -0.5,51.9,Old Dominion 72 - South Alabama 71
+6:30 PM ET,Arkansas,Arizona,Arizona,Arizona -6.9,73.5,Arkansas 69 - Arizona 76
+6:30 PM ET,Xavier,Marquette,Marquette,Marquette -5.5,69.1,Xavier 69 - Marquette 75
+7:00 PM ET,Sam Houston,Utah,Utah,Utah -4.8,66.8,Sam Houston 70 - Utah 75
+7:00 PM ET,NC State,Ole Miss,Ole Miss,Ole Miss -8.6,78.2,NC State 67 - Ole Miss 76
+7:00 PM ET,Virginia Tech,UCF,UCF,UCF -1.7,56.1,Virginia Tech 72 - UCF 74
+7:00 PM ET,Montreat,Elon,Elon,Elon -0.4,51.3,Montreat 72 - Elon 72
+7:30 PM ET,Washington St.,Seattle U,Seattle U,Seattle U -6.4,71.9,Washington St. 69 - Seattle U 76
+8:00 PM ET,Wyoming,Portland,Wyoming,Wyoming -3.2,61.5,Wyoming 73 - Portland 70
+8:00 PM ET,Central Ark.,Oral Roberts,Oral Roberts,Oral Roberts -0.4,51.5,Central Ark. 72 - Oral Roberts 72
+8:00 PM ET,Villanova,Creighton,Creighton,Creighton -5.6,69.4,Villanova 70 - Creighton 75
+8:30 PM ET,DePaul,St. John's (NY),St. John's (NY),St. John's (NY) -6.0,70.6,DePaul 69 - St. John's (NY) 75
+8:30 PM ET,Utah St.,Tulsa,Utah St.,Utah St. -5.4,69.0,Utah St. 75 - Tulsa 70
+9:00 PM ET,Clemson,Cincinnati,Cincinnati,Cincinnati -9.8,81.3,Clemson 67 - Cincinnati 77
+10:00 PM ET,La Sierra,CSUN,CSUN,CSUN -0.7,52.6,La Sierra 72 - CSUN 73
+10:00 PM ET,Baylor,Washington,Baylor,Baylor -4.3,65.2,Baylor 74 - Washington 70
+10:00 PM ET,CSU Bakersfield,LMU (CA),LMU (CA),LMU (CA) -4.3,65.2,CSU Bakersfield 71 - LMU (CA) 75
+10:30 PM ET,San Diego St.,BYU,BYU,BYU -5.7,69.9,San Diego St. 69 - BYU 75
