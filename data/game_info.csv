@@ -2470,3 +2470,92 @@ game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,s
 6655308,2026-12-18,Stanford,San Jose St.,61,55,False,final,10:00 PM ET
 6663037,2026-12-18,UC Irvine,New Mexico,88,79,False,final,10:00 PM ET
 6654750,2026-12-18,Pacific,Southern U.,88,83,False,final,11:00 PM ET
+6652717,2026-12-19,Syracuse,Providence,80,60,False,final,12:00 PM ET
+6654246,2026-12-19,South Dakota,Chicago St.,71,53,False,final,12:00 PM ET
+6655113,2026-12-19,Ohio St.,Kansas,82,90,False,final,12:00 PM ET
+6655121,2026-12-19,Georgetown,Seton Hall,66,69,False,final,12:00 PM ET
+6656054,2026-12-19,St. Bonaventure,Mercyhurst,64,67,False,final,12:00 PM ET
+6649775,2026-12-19,The Citadel,Tennessee Tech,57,109,False,final,1:00 PM ET
+6650917,2026-12-19,Northeastern,Rhode Island,76,87,False,final,1:00 PM ET
+6651304,2026-12-19,Penn,Monmouth,73,59,False,final,1:00 PM ET
+6652138,2026-12-19,Maryland,South Carolina,66,75,False,final,1:00 PM ET
+6652382,2026-12-19,Massachusetts,Stonehill,69,57,False,final,1:00 PM ET
+6652407,2026-12-19,Miami (OH),Ball St.,85,54,False,final,1:00 PM ET
+6653264,2026-12-19,Indiana St.,Murray St.,72,99,False,final,1:00 PM ET
+6654836,2026-12-19,Delaware St.,Franklin Pierce,77,68,False,final,1:00 PM ET
+6650082,2026-12-19,Louisville,Eastern Mich.,61,55,False,final,1:30 PM ET
+6649073,2026-12-19,Saint Joseph's,Coppin St.,72,56,False,final,2:00 PM ET
+6649342,2026-12-19,West Ga.,West Florida,74,66,False,final,2:00 PM ET
+6650783,2026-12-19,Ohio,Buffalo,79,73,False,final,2:00 PM ET
+6652491,2026-12-19,UNCW,Radford,92,64,False,final,2:00 PM ET
+6652806,2026-12-19,Chattanooga,Mercer,73,79,False,final,2:00 PM ET
+6653499,2026-12-19,FGCU,Tarleton St.,99,68,False,final,2:00 PM ET
+6653871,2026-12-19,Purdue Fort Wayne,Kuyper,96,44,False,final,2:00 PM ET
+6653884,2026-12-19,Stetson,Abilene Christian,87,84,False,final,2:00 PM ET
+6654186,2026-12-19,Navy,Presbyterian,60,71,False,final,2:00 PM ET
+6655136,2026-12-19,South Fla.,Kennesaw St.,82,90,False,final,2:00 PM ET
+6655506,2026-12-19,Hampton,UMES,58,49,False,final,2:00 PM ET
+6655874,2026-12-19,Temple,Wright St.,85,78,False,final,2:00 PM ET
+6655881,2026-12-19,Akron,Bowling Green,91,77,False,final,2:00 PM ET
+6650655,2026-12-19,North Carolina,Kentucky,74,105,False,final,2:30 PM ET
+6653341,2026-12-19,Penn St.,Lafayette,68,45,False,final,2:30 PM ET
+6660619,2026-12-19,Texas St.,Texas Southern,102,55,False,final,2:30 PM ET
+6648907,2026-12-19,Kansas City,Lindenwood,80,75,False,final,3:00 PM ET
+6649292,2026-12-19,Butler,Georgia Tech,76,68,False,final,3:00 PM ET
+6649758,2026-12-19,Southern Miss.,James Madison,55,83,False,final,3:00 PM ET
+6650006,2026-12-19,Austin Peay,Bellarmine,65,72,False,final,3:00 PM ET
+6652334,2026-12-19,NIU,Eastern Ill.,73,54,False,final,3:00 PM ET
+6652902,2026-12-19,Arkansas St.,Ga. Southern,93,69,False,final,3:00 PM ET
+6653313,2026-12-19,Longwood,Morgan St.,90,68,False,final,3:00 PM ET
+6653960,2026-12-19,UT Martin,Champion Chris.,125,35,False,final,3:00 PM ET
+6654487,2026-12-19,Mississippi St.,VCU,90,86,False,final,3:00 PM ET
+6655643,2026-12-19,Denver,Rice,83,81,False,final,3:00 PM ET
+6651159,2026-12-19,SMU,UNLV,73,68,False,final,3:30 PM ET
+6652677,2026-12-19,Towson,George Mason,56,66,False,final,3:30 PM ET
+6651544,2026-12-19,Wake Forest,West Virginia,69,83,False,final,3:45 PM ET
+6649207,2026-12-19,Louisiana,Marshall,75,69,False,final,4:00 PM ET
+6649554,2026-12-19,Furman,Western Caro.,78,60,False,final,4:00 PM ET
+6649696,2026-12-19,Yale,St. Joseph's (Brkln),100,50,False,final,4:00 PM ET
+6651262,2026-12-19,ETSU,UNC Greensboro,73,67,False,final,4:00 PM ET
+6652196,2026-12-19,Drexel,UAlbany,74,69,False,final,4:00 PM ET
+6653168,2026-12-19,North Ala.,Queens (NC),68,84,False,final,4:00 PM ET
+6654366,2026-12-19,Louisiana Tech,App State,47,51,False,final,4:00 PM ET
+6654624,2026-12-19,Auburn,Wisconsin,60,74,False,final,4:00 PM ET
+6649824,2026-12-19,Northwestern St.,McNeese,70,73,False,final,4:30 PM ET
+6649870,2026-12-19,Southern California,Jacksonville,97,52,False,final,4:30 PM ET
+6651851,2026-12-19,Tennessee St.,Alabama A&M,81,63,False,final,4:30 PM ET
+6651911,2026-12-19,UCF,Virginia Tech,68,69,False,final,4:30 PM ET
+6652951,2026-12-19,Houston Christian,LSU New Orleans ,91,67,False,final,4:30 PM ET
+6654428,2026-12-19,UCLA,Quinnipiac,114,46,False,final,4:30 PM ET
+6654744,2026-12-19,A&M-Corpus Christi,Lamar University,82,74,False,final,4:30 PM ET
+6655043,2026-12-19,UNC Asheville,Morehead St.,63,93,False,final,4:30 PM ET
+6655696,2026-12-19,Fresno St.,Sacramento St.,68,88,False,final,4:30 PM ET
+6655270,2026-12-19,Troy,Coastal Carolina,71,86,False,final,4:33 PM ET
+6650224,2026-12-19,Michigan St.,Gonzaga,76,74,False,final,5:00 PM ET
+6650691,2026-12-19,TCU,Holy Cross,90,67,False,final,5:00 PM ET
+6651025,2026-12-19,Samford,Wofford,72,74,False,final,5:00 PM ET
+6653383,2026-12-19,UIW,Nicholls,62,64,False,final,5:00 PM ET
+6654384,2026-12-19,Lipscomb,Southeast Mo. St.,81,84,False,final,5:00 PM ET
+6654728,2026-12-19,Purdue,Colorado,77,70,False,final,5:30 PM ET
+6654972,2026-12-19,South Alabama,Old Dominion,56,84,False,final,5:30 PM ET
+6662626,2026-12-19,UTRGV,SFA,74,70,False,final,5:30 PM ET
+6650408,2026-12-19,East Texas A&M,Southeastern La.,79,96,False,final,6:00 PM ET
+6650591,2026-12-19,Liberty,Dayton,85,81,False,final,6:00 PM ET
+6653600,2026-12-19,George Washington,San Francisco,79,75,False,final,6:00 PM ET
+6653951,2026-12-19,UT Arlington,North Florida,79,100,False,final,6:00 PM ET
+6651516,2026-12-19,Arizona,Arkansas,81,72,False,final,6:30 PM ET
+6653780,2026-12-19,Marquette,Xavier,75,53,False,final,6:30 PM ET
+6650350,2026-12-19,Utah,Sam Houston,68,79,False,final,7:00 PM ET
+6651464,2026-12-19,Ole Miss,NC State,84,66,False,final,7:00 PM ET
+6653558,2026-12-19,Elon,Montreat,94,56,False,final,7:00 PM ET
+6653537,2026-12-19,Seattle U,Washington St.,78,48,False,final,7:30 PM ET
+6654176,2026-12-19,Portland,Wyoming,59,63,False,final,8:00 PM ET
+6655002,2026-12-19,Oral Roberts,Central Ark.,93,96,False,final,8:00 PM ET
+6655368,2026-12-19,Creighton,Villanova,86,77,False,final,8:00 PM ET
+6652653,2026-12-19,St. John's (NY),DePaul,72,61,False,final,8:30 PM ET
+6653566,2026-12-19,Tulsa,Utah St.,69,80,False,final,8:30 PM ET
+6653028,2026-12-19,Cincinnati,Clemson,63,50,False,final,9:00 PM ET
+6653697,2026-12-19,LMU (CA),CSU Bakersfield,59,73,False,final,9:00 PM ET
+6651760,2026-12-19,CSUN,La Sierra,123,65,False,final,10:00 PM ET
+6652766,2026-12-19,Washington,Baylor,70,79,False,final,10:00 PM ET
+6650989,2026-12-19,BYU,San Diego St.,69,70,False,final,11:00 PM ET
