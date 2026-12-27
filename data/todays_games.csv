@@ -1,12 +1,5 @@
 game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,start_time
-6653671,2026-12-23,Hawaii,Alabama St.,79,67,False,final,12:00 AM ET
-6656346,2026-12-23,Wagner,NJIT,0,0,False,pre,1:00 PM ET
-6655618,2026-12-23,Robert Morris,Ohio,0,0,False,pre,2:00 PM ET
-6651372,2026-12-23,UConn,Georgetown,0,0,False,pre,3:00 PM ET
-6654901,2026-12-23,Boise St.,New Mexico,0,0,False,pre,3:30 PM ET
-6652352,2026-12-23,Butler,Marquette,0,0,False,pre,6:00 PM ET
-6655271,2026-12-23,Oregon St.,Santa Clara,0,0,False,pre,6:00 PM ET
-6650410,2026-12-23,Dayton,Southeastern La.,0,0,False,pre,7:00 PM ET
-6654669,2026-12-23,Marshall,West Va. Tech,0,0,False,pre,7:00 PM ET
-6652654,2026-12-23,Seton Hall,St. John's (NY),0,0,False,pre,8:00 PM ET
-6653740,2026-12-23,Arizona St.,Idaho,0,0,False,pre,8:00 PM ET
+6656181,2026-12-27,Duquesne,Cleary,0,0,False,pre,2:00 PM ET
+6656148,2026-12-27,Saint Louis,Mo. Baptist,0,0,False,pre,3:00 PM ET
+6655433,2026-12-27,Sam Houston,Our Lady of the Lake,0,0,False,pre,3:30 PM ET
+6655154,2026-12-27,George Mason,McDaniel,0,0,False,pre,4:00 PM ET
