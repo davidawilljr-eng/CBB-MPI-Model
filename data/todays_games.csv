@@ -1,5 +1,37 @@
 game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,start_time
-6656181,2026-12-27,Duquesne,Cleary,0,0,False,pre,2:00 PM ET
-6656148,2026-12-27,Saint Louis,Mo. Baptist,0,0,False,pre,3:00 PM ET
-6655433,2026-12-27,Sam Houston,Our Lady of the Lake,0,0,False,pre,3:30 PM ET
-6655154,2026-12-27,George Mason,McDaniel,0,0,False,pre,4:00 PM ET
+6652202,2026-12-28,Drexel,Cairn,121,48,False,final,12:00 PM ET
+6655404,2026-12-28,FDU,Manhattanville,89,46,False,final,12:00 PM ET
+6653449,2026-12-28,Fla. Atlantic,St. Thomas (FL),109,61,False,final,1:00 PM ET
+6653758,2026-12-28,FGCU,Florida Tech,78,55,False,final,2:00 PM ET
+6654959,2026-12-28,Jacksonville,Fort Lauderdale,102,60,False,final,2:00 PM ET
+6655197,2026-12-28,N.C. Central,Truett-McConnell,98,65,False,final,2:00 PM ET
+6656055,2026-12-28,St. Bonaventure,Roberts Wesleyan,88,41,False,final,2:00 PM ET
+6660552,2026-12-28,USC Upstate,Virginia-Lynchburg,0,0,False,pre,2:00 PM ET
+6654751,2026-12-28,Southern U.,Southern-N.O.,51,43,False,live,3:00 PM ET
+6655977,2026-12-28,Grambling,Biblical Stud. (TX),47,47,False,live,3:00 PM ET
+6656107,2026-12-28,Winthrop,Morris,62,43,False,live,3:00 PM ET
+6652492,2026-12-28,UNCW,Columbia (SC),0,0,False,pre,5:00 PM ET
+6653317,2026-12-28,Longwood,Lynchburg,0,0,False,pre,5:00 PM ET
+6654177,2026-12-28,Portland,Evergreen St.,0,0,False,pre,5:00 PM ET
+6654974,2026-12-28,Old Dominion,Charleston So.,0,0,False,pre,5:00 PM ET
+6652681,2026-12-28,Towson,Johns Hopkins,0,0,False,pre,6:00 PM ET
+6649530,2026-12-28,Kentucky,Gardner-Webb,0,0,False,pre,7:00 PM ET
+6649760,2026-12-28,James Madison,Notre Dame (MD),0,0,False,pre,7:00 PM ET
+6650835,2026-12-28,High Point,Pfeiffer,0,0,False,pre,7:00 PM ET
+6653405,2026-12-28,Ole Miss,Jackson St.,0,0,False,pre,7:00 PM ET
+6655559,2026-12-28,Presbyterian,Columbia Int'l,0,0,False,pre,7:00 PM ET
+6656093,2026-12-28,South Alabama,Mobile,0,0,False,pre,7:00 PM ET
+6649250,2026-12-28,Mississippi St.,Campbell,0,0,False,pre,7:30 PM ET
+6653885,2026-12-28,Central Ark.,Stetson,0,0,False,pre,7:30 PM ET
+6655083,2026-12-28,Western Ky.,Bethel (TN),0,0,False,pre,7:30 PM ET
+6655541,2026-12-28,Texas Tech,Mississippi Val.,0,0,False,pre,7:30 PM ET
+6649346,2026-12-28,Tarleton St.,West Florida,0,0,False,pre,8:00 PM ET
+6650010,2026-12-28,Austin Peay,Tenn. Southern,0,0,False,pre,8:00 PM ET
+6653058,2026-12-28,Oklahoma,ULM,0,0,False,pre,8:00 PM ET
+6653214,2026-12-28,Southern Ind.,Brescia,0,0,False,pre,8:00 PM ET
+6654646,2026-12-28,LSU,Washington St.,0,0,False,pre,8:00 PM ET
+6655338,2026-12-28,Northern Ariz.,Benedictine Mesa,0,0,False,pre,8:00 PM ET
+6650160,2026-12-28,Idaho St.,Northwest Indian,0,0,False,pre,9:00 PM ET
+6651520,2026-12-28,Arizona,UIW,0,0,False,pre,9:00 PM ET
+6666064,2026-12-28,UC Davis,Pacific Union,0,0,False,pre,9:00 PM ET
+6655736,2026-12-28,Washington,Cornell,0,0,False,pre,10:00 PM ET
