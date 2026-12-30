@@ -2796,3 +2796,80 @@ game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,s
 6651520,2026-12-28,Arizona,UIW,91,61,False,final,9:00 PM ET
 6666064,2026-12-28,UC Davis,Pacific Union,103,49,False,final,9:00 PM ET
 6655736,2026-12-28,Washington,Cornell,85,64,False,final,10:00 PM ET
+6652869,2026-12-29,Clemson,Virginia,65,74,False,final,12:00 PM ET
+6649115,2026-12-29,NJIT,Saint Elizabeth,102,70,False,final,2:00 PM ET
+6650294,2026-12-29,Dartmouth,Stonehill,47,55,False,final,2:00 PM ET
+6652621,2026-12-29,Houston,A&M-Corpus Christi,95,58,False,final,2:00 PM ET
+6653230,2026-12-29,Delaware,Georgian Court,77,56,False,final,2:00 PM ET
+6653582,2026-12-29,Oklahoma St.,Houston Christian,87,52,False,final,2:00 PM ET
+6655142,2026-12-29,UNC Asheville,Spartanburg Meth.,111,48,False,final,2:00 PM ET
+6655446,2026-12-29,Bryant,Harvard,51,75,False,final,2:00 PM ET
+6660600,2026-12-29,UMass Lowell,Emerson,85,52,False,final,2:00 PM ET
+6655619,2026-12-29,Ohio,Bry. & Strat. (OH) USCAA,109,63,False,final,3:00 PM ET
+6649950,2026-12-29,Central Mich.,Mich.-Dearborn,92,75,False,final,3:30 PM ET
+6655252,2026-12-29,Cincinnati,Bethune-Cookman,94,59,False,final,5:00 PM ET
+6660625,2026-12-29,Texas Southern,TAMU-San Antonio,89,81,False,final,5:00 PM ET
+6649077,2026-12-29,UMBC,Coppin St.,63,75,False,final,6:00 PM ET
+6650466,2026-12-29,Florida,LIU,77,48,False,final,6:00 PM ET
+6652263,2026-12-29,Florida St.,Syracuse,67,53,False,final,6:00 PM ET
+6652597,2026-12-29,Brown,Maine,62,46,False,final,6:00 PM ET
+6653239,2026-12-29,South Carolina,South Carolina St.,99,63,False,final,6:00 PM ET
+6654837,2026-12-29,Rutgers,Delaware St.,104,51,False,final,6:00 PM ET
+6655884,2026-12-29,Bowling Green,Aquinas,99,57,False,final,6:00 PM ET
+6653999,2026-12-29,Binghamton,Marywood,88,59,False,final,6:07 PM ET
+6652140,2026-12-29,Maryland,Radford,70,53,False,final,6:30 PM ET
+6652942,2026-12-29,UAlbany,Columbia,75,80,False,final,6:30 PM ET
+6655862,2026-12-29,Nicholls,Biblical Stud. (TX),107,81,False,final,6:30 PM ET
+6650038,2026-12-29,Central Conn. St.,Elms,91,54,False,final,7:00 PM ET
+6652278,2026-12-29,Belmont,UNI,58,69,False,final,7:00 PM ET
+6652408,2026-12-29,Ball St.,East-West U.,117,43,False,final,7:00 PM ET
+6652812,2026-12-29,Baylor,Mississippi Val.,112,49,False,final,7:00 PM ET
+6652816,2026-12-29,Tennessee,Norfolk St.,80,62,False,final,7:00 PM ET
+6653030,2026-12-29,Indiana St.,Drake,74,66,False,final,7:00 PM ET
+6653520,2026-12-29,Vermont,Western New Eng.,78,53,False,final,7:00 PM ET
+6653539,2026-12-29,Illinois,Seattle U,99,76,False,final,7:00 PM ET
+6653836,2026-12-29,Mount St. Mary's,Marist,71,66,False,final,7:00 PM ET
+6653977,2026-12-29,Rider,Quinnipiac,61,70,False,final,7:00 PM ET
+6654350,2026-12-29,Miami (OH),Union Commonwealth,102,61,False,final,7:00 PM ET
+6654812,2026-12-29,Merrimack,Iona,64,61,False,final,7:00 PM ET
+6654859,2026-12-29,Fairfield,Siena,72,79,False,final,7:00 PM ET
+6655045,2026-12-29,UNLV,Westminster (UT),88,62,False,final,7:00 PM ET
+6655369,2026-12-29,Villanova,FDU,78,59,False,final,7:00 PM ET
+6656047,2026-12-29,Hofstra,Molloy,103,46,False,final,7:00 PM ET
+6656191,2026-12-29,Le Moyne,SUNY ESF,125,51,False,final,7:00 PM ET
+6656253,2026-12-29,Georgia,North Florida,106,61,False,final,7:00 PM ET
+6649828,2026-12-29,SFA,Northwestern St.,73,74,False,final,7:30 PM ET
+6656201,2026-12-29,San Jose St.,Lincoln (CA),108,48,False,final,7:30 PM ET
+6649614,2026-12-29,Texas A&M,Prairie View,120,70,False,final,8:00 PM ET
+6650697,2026-12-29,TCU,Oral Roberts,78,67,False,final,8:00 PM ET
+6650941,2026-12-29,Texas,East Texas A&M,97,66,False,final,8:00 PM ET
+6651089,2026-12-29,Miami (FL),NC State,85,75,False,final,8:00 PM ET
+6652244,2026-12-29,Vanderbilt,Alcorn,106,71,False,final,8:00 PM ET
+6652520,2026-12-29,Evansville,Illinois St.,59,82,False,final,8:00 PM ET
+6652953,2026-12-29,Kansas,LSU New Orleans ,93,58,False,final,8:00 PM ET
+6653623,2026-12-29,Kansas St.,Omaha,76,59,False,final,8:00 PM ET
+6653910,2026-12-29,Minnesota,UTSA,91,56,False,final,8:00 PM ET
+6654072,2026-12-29,Grand Canyon,Justice U.,114,84,False,final,8:00 PM ET
+6654417,2026-12-29,Arkansas,UTRGV,84,67,False,final,8:00 PM ET
+6654547,2026-12-29,Northwestern,Chicago St.,83,62,False,final,8:00 PM ET
+6654727,2026-12-29,Colorado,Denver,73,66,False,final,8:00 PM ET
+6654982,2026-12-29,Michigan St.,Penn,110,65,False,final,8:00 PM ET
+6655274,2026-12-29,Santa Clara,Dominican (CA),139,70,False,final,8:00 PM ET
+6655376,2026-12-29,Iowa St.,New Hampshire,97,41,False,final,8:00 PM ET
+6655384,2026-12-29,Murray St.,UIC,102,64,False,final,8:00 PM ET
+6652000,2026-12-29,Iowa,South Dakota,72,45,False,final,8:30 PM ET
+6654628,2026-12-29,Auburn,Morgan St.,109,56,False,final,8:30 PM ET
+6653344,2026-12-29,Bradley,Valparaiso,82,78,False,final,9:00 PM ET
+6653741,2026-12-29,Arizona St.,Southern Ill.,92,71,False,final,9:00 PM ET
+6654902,2026-12-29,Boise St.,Lamar University,118,106,False,final,9:00 PM ET
+6655215,2026-12-29,New Mexico,Northern N.M.,120,58,False,final,9:00 PM ET
+6655394,2026-12-29,UTEP,N.M. Highlands,107,61,False,final,9:00 PM ET
+6660593,2026-12-29,Utah St.,Pacific,81,53,False,final,9:00 PM ET
+6660605,2026-12-29,UC Irvine,Fresno St.,94,48,False,final,9:00 PM ET
+6649698,2026-12-29,San Francisco,Yale,77,61,False,final,10:00 PM ET
+6650354,2026-12-29,Utah,Air Force,95,98,False,final,10:00 PM ET
+6651223,2026-12-29,Nevada,South Dakota St.,86,64,False,final,10:00 PM ET
+6651432,2026-12-29,Alabama,Samford,82,64,False,final,10:00 PM ET
+6652074,2026-12-29,UCLA,San Diego St.,85,84,False,final,10:00 PM ET
+6653474,2026-12-29,Saint Mary's (CA),Princeton,97,87,False,final,10:00 PM ET
+6656166,2026-12-29,LMU (CA),Pepperdine,80,77,False,final,10:00 PM ET
