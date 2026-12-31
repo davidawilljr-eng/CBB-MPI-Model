@@ -2873,3 +2873,54 @@ game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,s
 6652074,2026-12-29,UCLA,San Diego St.,85,84,False,final,10:00 PM ET
 6653474,2026-12-29,Saint Mary's (CA),Princeton,97,87,False,final,10:00 PM ET
 6656166,2026-12-29,LMU (CA),Pepperdine,80,77,False,final,10:00 PM ET
+6652979,2026-12-30,Michigan,Toledo,86,61,False,final,12:00 PM ET
+6649558,2026-12-30,Western Caro.,Chattanooga,73,72,False,final,1:00 PM ET
+6650059,2026-12-30,Nebraska,New Haven,93,53,False,final,2:00 PM ET
+6652861,2026-12-30,Loyola Maryland,Boston U.,70,77,False,final,2:00 PM ET
+6653000,2026-12-30,Notre Dame,Stanford,60,49,False,final,2:00 PM ET
+6653122,2026-12-30,Holy Cross,Army West Point,56,75,False,final,2:00 PM ET
+6655647,2026-12-30,Rice,Temple,60,59,False,final,2:00 PM ET
+6656261,2026-12-30,Western Ill.,Culver-Stockton,104,76,False,final,2:00 PM ET
+6651644,2026-12-30,North Carolina,California,79,62,False,final,4:00 PM ET
+6654187,2026-12-30,Navy,Lafayette,69,67,False,final,4:00 PM ET
+6654439,2026-12-30,Ohio St.,Oregon,94,76,False,final,4:00 PM ET
+6655497,2026-12-30,DePaul,Seton Hall,73,64,False,final,4:00 PM ET
+6654890,2026-12-30,Lehigh,American,68,78,False,final,4:30 PM ET
+6649779,2026-12-30,Wofford,Tennessee Tech,79,81,False,final,6:00 PM ET
+6651676,2026-12-30,Purdue,Southern California,81,76,False,final,6:00 PM ET
+6652449,2026-12-30,Massachusetts,Akron,70,81,False,final,6:00 PM ET
+6652655,2026-12-30,Providence,St. John's (NY),79,58,False,final,6:00 PM ET
+6653841,2026-12-30,Youngstown St.,NIU,74,77,False,final,6:00 PM ET
+6654099,2026-12-30,VMI,Furman,78,83,False,final,6:00 PM ET
+6661375,2026-12-30,Mercer,ETSU,80,82,False,final,6:00 PM ET
+6649432,2026-12-30,Oakland,Green Bay,72,57,False,final,7:00 PM ET
+6651794,2026-12-30,Detroit Mercy,Milwaukee,80,86,False,final,7:00 PM ET
+6652645,2026-12-30,Northern Ky.,IU Indy,78,79,False,final,7:00 PM ET
+6653286,2026-12-30,Bucknell,Colgate,45,68,False,final,7:00 PM ET
+6653672,2026-12-30,Alabama St.,Talladega,72,70,False,final,7:00 PM ET
+6653874,2026-12-30,Purdue Fort Wayne,Robert Morris,59,65,False,final,7:00 PM ET
+6654247,2026-12-30,Dayton,La Salle,81,66,False,final,7:00 PM ET
+6654326,2026-12-30,Saint Joseph's,Rhode Island,75,62,False,final,7:00 PM ET
+6655156,2026-12-30,George Mason,Richmond,87,74,False,final,7:00 PM ET
+6655875,2026-12-30,Cleveland St.,Wright St.,66,100,False,final,7:00 PM ET
+6656061,2026-12-30,UNC Greensboro,The Citadel,77,69,False,final,7:00 PM ET
+6656149,2026-12-30,Fordham,Saint Louis,91,82,False,final,7:00 PM ET
+6656182,2026-12-30,Duquesne,Davidson,57,85,False,final,7:00 PM ET
+6656286,2026-12-30,Florida A&M,Thomas (GA),74,84,False,final,7:00 PM ET
+6654948,2026-12-30,Georgia Tech,Duke,60,80,False,final,7:30 PM ET
+6655346,2026-12-30,UAB,Tulane,80,81,False,final,7:30 PM ET
+6660490,2026-12-30,Samford,Covenant,108,79,False,final,7:30 PM ET
+6651853,2026-12-30,Alabama A&M,William Carey,75,78,False,final,8:00 PM ET
+6653483,2026-12-30,Virginia Tech,Louisville,80,84,False,final,8:00 PM ET
+6653782,2026-12-30,Georgetown,Xavier,85,83,False,final,8:00 PM ET
+6653887,2026-12-30,Little Rock,Stetson,90,88,False,final,8:00 PM ET
+6654546,2026-12-30,St. Bonaventure,VCU,78,64,False,final,8:00 PM ET
+6654555,2026-12-30,Tulsa,South Fla.,87,88,False,final,8:00 PM ET
+6654790,2026-12-30,Loyola Chicago,George Washington,93,98,False,final,8:00 PM ET
+6655101,2026-12-30,Wisconsin,Colorado St.,69,61,False,final,8:00 PM ET
+6656280,2026-12-30,Kansas City,Lincoln (MO),88,73,False,final,8:30 PM ET
+6648911,2026-12-30,SIUE,Lindenwood,74,62,False,final,9:00 PM ET
+6653962,2026-12-30,UT Martin,Morehead St.,84,67,False,final,9:00 PM ET
+6650869,2026-12-30,North Dakota,Minn.-Morris,129,68,False,final,9:30 PM ET
+6654621,2026-12-30,Memphis,East Carolina,89,73,False,final,9:30 PM ET
+6655044,2026-12-30,Oregon St.,Western Ore.,109,50,False,final,10:00 PM ET
