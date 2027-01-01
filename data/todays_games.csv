@@ -1,48 +1,14 @@
 game_id,date,home_team,away_team,home_score,away_score,neutral_site,game_state,start_time
-6651059,2026-12-31,Georgia St.,Southern Miss.,34,13,False,live,1:00 PM ET
-6651308,2026-12-31,Stony Brook,Monmouth,15,9,False,live,1:00 PM ET
-6652944,2026-12-31,Columbia,Sarah Lawrence,31,19,False,live,1:00 PM ET
-6654367,2026-12-31,App State,Troy,15,16,False,live,1:00 PM ET
-6655507,2026-12-31,Hampton,Regent,24,18,False,live,1:00 PM ET
-6679688,2026-12-31,Howard,Bowie St.,19,18,False,live,1:00 PM ET
-6649763,2026-12-31,James Madison,Arkansas St.,0,0,False,pre,2:00 PM ET
-6650012,2026-12-31,Queens (NC),Austin Peay,0,0,False,pre,2:00 PM ET
-6652204,2026-12-31,William & Mary,Drexel,0,0,False,pre,2:00 PM ET
-6652493,2026-12-31,UNCW,Campbell,0,0,False,pre,2:00 PM ET
-6653562,2026-12-31,Elon,N.C. A&T,0,0,False,pre,2:00 PM ET
-6653759,2026-12-31,Central Ark.,FGCU,0,0,False,pre,2:00 PM ET
-6654252,2026-12-31,Old Dominion,ULM,0,0,False,pre,2:00 PM ET
-6655281,2026-12-31,North Dakota St.,Concordia (NE),0,0,False,pre,2:00 PM ET
-6655812,2026-12-31,Bellarmine,North Ala.,0,0,False,pre,2:00 PM ET
-6660569,2026-12-31,Omaha,Park (AZ),0,0,False,pre,2:00 PM ET
-6649213,2026-12-31,Ga. Southern,Louisiana,0,0,False,pre,3:00 PM ET
-6653953,2026-12-31,UT Arlington,Jacksonville,0,0,False,pre,3:00 PM ET
-6654300,2026-12-31,Coastal Carolina,Louisiana Tech,0,0,False,pre,3:00 PM ET
-6654385,2026-12-31,Lipscomb,West Ga.,0,0,False,pre,3:00 PM ET
-6655434,2026-12-31,Sam Houston,Missouri St.,0,0,False,pre,3:30 PM ET
-6651764,2026-12-31,Sacramento St.,CSUN,0,0,False,pre,4:00 PM ET
-6653448,2026-12-31,Utah Valley,CSU Bakersfield,0,0,False,pre,4:00 PM ET
-6654143,2026-12-31,Col. of Charleston,Northeastern,0,0,False,pre,4:00 PM ET
-6654516,2026-12-31,New Mexico St.,FIU,0,0,False,pre,4:00 PM ET
-6655019,2026-12-31,Montana St.,Portland St.,0,0,False,pre,4:00 PM ET
-6655068,2026-12-31,Weber St.,Northern Ariz.,0,0,False,pre,4:00 PM ET
-6655517,2026-12-31,Abilene Christian,North Florida,0,0,False,pre,4:00 PM ET
-6666816,2026-12-31,Marshall,South Alabama,0,0,False,pre,4:00 PM ET
-6652336,2026-12-31,Eastern Ill.,Southeast Mo. St.,0,0,False,pre,4:30 PM ET
-6649141,2026-12-31,Cal St. Fullerton,UC San Diego,0,0,False,pre,5:00 PM ET
-6649348,2026-12-31,West Florida,Eastern Ky.,0,0,False,pre,5:00 PM ET
-6652076,2026-12-31,San Diego St.,LIFE Pacific,0,0,False,pre,5:00 PM ET
-6653805,2026-12-31,Jacksonville St.,Middle Tenn.,0,0,False,pre,5:00 PM ET
-6653826,2026-12-31,Creighton,Marquette,0,0,False,pre,5:00 PM ET
-6654404,2026-12-31,UC Riverside,Cal Poly,0,0,False,pre,5:00 PM ET
-6655916,2026-12-31,Eastern Wash.,Southern Utah,0,0,False,pre,5:00 PM ET
-6653428,2026-12-31,Long Beach St.,UC Irvine,0,0,False,pre,6:00 PM ET
-6654688,2026-12-31,Montana,Northern Colo.,0,0,False,pre,6:00 PM ET
-6655084,2026-12-31,Kennesaw St.,Western Ky.,0,0,False,pre,6:00 PM ET
-6655926,2026-12-31,Fla. Atlantic,Charlotte,0,0,False,pre,6:00 PM ET
-6651374,2026-12-31,Butler,UConn,0,0,False,pre,7:00 PM ET
-6650226,2026-12-31,Gonzaga,Cornell,0,0,False,pre,8:00 PM ET
-6654599,2026-12-31,Wichita St.,North Texas,0,0,False,pre,8:00 PM ET
-6653216,2026-12-31,Southern Ind.,Tennessee St.,0,0,False,pre,8:30 PM ET
-6648951,2026-12-31,California Baptist,UC Santa Barbara,0,0,False,pre,9:00 PM ET
-6656087,2026-12-31,Idaho,Utah Tech,0,0,False,pre,9:00 PM ET
+6650517,2027-01-01,Marist,Canisius,0,0,False,pre,2:00 PM ET
+6651344,2027-01-01,Quinnipiac,Saint Peter's,0,0,False,pre,2:00 PM ET
+6653139,2027-01-01,Manhattan,Merrimack,0,0,False,pre,2:00 PM ET
+6654877,2027-01-01,Sacred Heart,Niagara,0,0,False,pre,2:00 PM ET
+6656108,2027-01-01,Winthrop,Gardner-Webb,0,0,False,pre,2:00 PM ET
+6656122,2027-01-01,USC Upstate,UNC Asheville,0,0,False,pre,2:00 PM ET
+6654813,2027-01-01,Siena,Iona,0,0,False,pre,3:00 PM ET
+6653034,2027-01-01,Murray St.,Drake,0,0,False,pre,4:00 PM ET
+6654204,2027-01-01,Radford,Presbyterian,0,0,False,pre,4:00 PM ET
+6655046,2027-01-01,Utah St.,Westminster (UT),0,0,False,pre,4:00 PM ET
+6652279,2027-01-01,Belmont,UIC,0,0,False,pre,5:00 PM ET
+6653318,2027-01-01,Longwood,Charleston So.,0,0,False,pre,5:00 PM ET
+6653978,2027-01-01,Rider,Fairfield,0,0,False,pre,7:00 PM ET
